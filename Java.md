@@ -1,5 +1,5 @@
 ## SOME USEFULL CODE IN _JAVA_
-1. ### iText + custom fonts:
+### iText + custom fonts:
 1. Font static class:
 ```java
 public static final String SOME_FONT = pathToFont("SomeFont");
