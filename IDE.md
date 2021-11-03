@@ -1,5 +1,5 @@
 # Eclipse:
-### Migrate from Subversive to Subclipse:
+### Migrate from Subversive to Subclipse
 
 1. Team > Disconnect on all projects
 2. Uninstall Subversive
@@ -13,7 +13,7 @@ or
 3. Exit from Eclipse
 4. **find .metadata/.plugins/org.eclipse.core.resources/.projects -name 'properties.index' -delete**
 ------
-### Subclipse/Subversive Native JavaHL:
+### Subclipse/Subversive Native JavaHL
 ```
 Failed to load JavaHL Library.
 These are the errors that were encountered:
