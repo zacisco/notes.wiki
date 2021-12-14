@@ -19,6 +19,9 @@ in /etc/profiles.d
 
 `echo export PATH=$PATH:_path_to_nodejs_/bin > nodejs.sh`
 
+for apply now:
+
+`. /etc/profiles.d/./nodejs.sh`
 
 ### Enable Corepack
 Node.js >= 16.10:
