@@ -1,8 +1,9 @@
 ## Install
+### Download
 https://nodejs.org/en/download/ - LTS
 
 https://nodejs.org/en/download/current/ - Current
-
+### Unpack and install
 unpack to bin,include,man,share to /usr/local
 
 or
