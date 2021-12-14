@@ -27,8 +27,8 @@ Node.js < 16.10:
 
 `npm i -g corepack`
 
-### Yarn
+## Yarn
 `yarn init -2` - By default, yarn init -2 will setup your project to be compatible with Zero-Installs, which requires checking-in your cache in your repository; check your .gitignore if you wish to disable this.
 
-#### Yarn update
+### Yarn update
 `yarn set version stable`
