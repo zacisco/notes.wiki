@@ -9,9 +9,10 @@ or
 
 unpack all to /opt
 
-`chown -R root:root _path_to_nodejs_`
-
-`chmod -R +w _path_to_nodejs_`
+```
+chown -R root:root _path_to_nodejs_
+chmod -R +w _path_to_nodejs_
+```
 
 in /etc/profiles.d
 
