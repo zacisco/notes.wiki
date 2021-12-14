@@ -16,3 +16,19 @@ unpack all to /opt
 in /etc/profiles.d
 
 `echo export PATH=$PATH:_path_to_nodejs_/bin > nodejs.sh`
+
+
+### Enable Corepack
+Node.js >= 16.10:
+
+`corepack enable`
+
+Node.js < 16.10:
+
+`npm i -g corepack`
+
+### Yarn
+`yarn init -2` - By default, yarn init -2 will setup your project to be compatible with Zero-Installs, which requires checking-in your cache in your repository; check your .gitignore if you wish to disable this.
+
+#### Yarn update
+`yarn set version stable`
