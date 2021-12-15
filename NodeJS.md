@@ -1,4 +1,4 @@
-## Install
+## NodeJS itself
 ### Download
 https://nodejs.org/en/download/ - LTS
 
@@ -42,3 +42,7 @@ Node.js < 16.10:
 [Migrate from v3 to v4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md) and [Migrate from v3 to v4 issues](https://github.com/ccns/PttChrome/commit/a18d2c2532340cbd751246fbdcbcdd5e7398c76a)
 
 `"start": "webpack serve --mode development --hot"` - run dev-server through @webpack-cli/serve
+
+## Static site examples/manuals
+* [manual 1](https://www.sitepoint.com/bundle-static-site-webpack/)
+* [manual 2](https://habr.com/ru/post/350886/)
