@@ -39,6 +39,6 @@ Node.js < 16.10:
 `yarn set version stable`
 
 ## Webpack Dev Server
-[Migrate from v3 to v4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md), [Migrate from v3 to v4 issues](https://github.com/ccns/PttChrome/commit/a18d2c2532340cbd751246fbdcbcdd5e7398c76a)
+[Migrate from v3 to v4](https://github.com/webpack/webpack-dev-server/blob/master/migration-v4.md) and [Migrate from v3 to v4 issues](https://github.com/ccns/PttChrome/commit/a18d2c2532340cbd751246fbdcbcdd5e7398c76a)
 
 `"start": "webpack serve --mode development --hot"` - run dev-server through @webpack-cli/serve
