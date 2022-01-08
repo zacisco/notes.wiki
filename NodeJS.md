@@ -1,3 +1,6 @@
+## NVM (prefered mathod)
+go to [NVM Repo](https://github.com/nvm-sh/nvm)
+
 ## NodeJS itself
 ### Download
 https://nodejs.org/en/download/ - LTS
