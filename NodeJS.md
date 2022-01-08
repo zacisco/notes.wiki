@@ -1,5 +1,8 @@
-## NVM (prefered mathod)
+## NVM (prefered method)
 go to [NVM Repo](https://github.com/nvm-sh/nvm)
+
+## N (2nd prefered method)
+go to [N Repo](https://github.com/tj/n)
 
 ## NodeJS itself
 ### Download
