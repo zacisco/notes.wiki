@@ -1,5 +1,8 @@
 # SOME USEFULL CODE IN _JAVA_
 ## What XML Parser is using?
+do you have exception: **AbstractMethodError: javax.xml.parsers.DocumentBuilderFactory.setFeature(L/java.lang.String;Z)V**
+
+solve:
 ```java
 private static void OutputJaxpImplementationInfo() {
    System.out.println(getJaxpImplementationInfo("DocumentBuilderFactory", DocumentBuilderFactory.newInstance().getClass()));
