@@ -1,0 +1,56 @@
+# Install
+## Docker
+### For Debian ([Source](https://docs.docker.com/engine/install/debian/)):
+Add key:
+
+```console
+wget -qO - https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+```
+
+Add repo:
+
+```console
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+```
+
+Install:
+
+```console
+sudo apt install docker-ce docker-ce-cli containerd.io
+```
+
+## Compose
+### Linux ([Source](https://github.com/docker/compose))
+Download Docker Compose binaries from the
+[release page](https://github.com/docker/compose/releases) on this repository.
+
+Rename the relevant binary for your OS to `docker-compose` and copy it to `$HOME/.docker/cli-plugins` 
+
+Or copy it into one of these folders for installing it system-wide:
+
+* `/usr/local/lib/docker/cli-plugins` OR `/usr/local/libexec/docker/cli-plugins`
+* `/usr/lib/docker/cli-plugins` OR `/usr/libexec/docker/cli-plugins`
+
+(might require to make the downloaded file executable with `chmod +x`)
+
+#### Latest now 2.3.3:
+
+For active user:
+
+```console
+DOCKER_CONFIG=${DOCKER_CONFIG:-$HOME/.docker}
+```
+
+For all users:
+
+```console
+DOCKER_CONFIG=${DOCKER_CONFIG:/usr/local/lib/docker}
+```
+
+then:
+
+```console
+mkdir -p $DOCKER_CONFIG/cli-plugins
+wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/compose/releases/tag/v2.3.3/docker-compose-$(uname -s | tr '[A-Z]' '[a-z]')-$(uname -m)
+chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
+```
