@@ -54,3 +54,6 @@ mkdir -p $DOCKER_CONFIG/cli-plugins
 wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/compose/releases/tag/v2.3.3/docker-compose-$(uname -s | tr '[A-Z]' '[a-z]')-$(uname -m)
 chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
+
+### Dockerfile documentation
+[Link](https://docs.docker.com/engine/reference/builder/)
