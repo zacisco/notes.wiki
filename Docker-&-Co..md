@@ -22,6 +22,8 @@ sudo apt install docker-ce docker-ce-cli containerd.io
 ### Dockerfile documentation
 [Link](https://docs.docker.com/engine/reference/builder/)
 
+[Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
+
 ## Compose
 ### Linux ([Source](https://github.com/docker/compose))
 Download Docker Compose binaries from the
