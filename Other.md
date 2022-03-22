@@ -41,7 +41,9 @@ https://habr.com/ru/post/146429/
 https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-razrabotki-prilozhenija-na-spring-boot-i-axon-framework/
  
 https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR
- 
+
+https://youtu.be/R0-eoLp871s
+
 #### Java Distr:
 https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
  
