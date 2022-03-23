@@ -1,7 +1,8 @@
-### Malware OpenSource
+#### Malware OpenSource
 
 [LINK](https://docs.google.com/spreadsheets/u/0/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7rBiFE*PO61HLr54xWWFHu7-qvfUg)
 ***
+### LINKs
 https://www.youtube.com/watch?v=7uxROJ1nduk
 
 https://youtu.be/yRnSUDx3Y8k
@@ -13,9 +14,7 @@ https://youtu.be/2yAbbsuNBPc
 https://youtu.be/V9vm38grr6o
  
 https://youtu.be/KPLJ0i5Ocws
- 
-https://youtu.be/ZfbQfUAPVWY
- 
+
 https://youtu.be/I18TNwZ2Nqg
 
 https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi
@@ -43,6 +42,9 @@ https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-ra
 https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR
 
 https://youtu.be/R0-eoLp871s
+#### Kafka:
+* https://youtu.be/-AZOi3kP9Js
+* https://youtu.be/ZfbQfUAPVWY
 
 #### Java Distr:
 https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
