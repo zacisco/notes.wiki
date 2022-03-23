@@ -43,8 +43,8 @@ https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR
 
 https://youtu.be/R0-eoLp871s
 #### Kafka:
-* https://youtu.be/-AZOi3kP9Js
-* https://youtu.be/ZfbQfUAPVWY
+* [Про Kafka (основы)](https://youtu.be/-AZOi3kP9Js)
+* [Применение kafka для связи микросервисов на Java Spring Boot](https://youtu.be/ZfbQfUAPVWY) (OTUS)
 
 #### Java Distr:
 https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
