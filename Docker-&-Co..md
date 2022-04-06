@@ -59,3 +59,6 @@ mkdir -p $DOCKER_CONFIG/cli-plugins
 wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/compose/releases/download/v2.4.1/docker-compose-$(uname -s | tr '[A-Z]' '[a-z]')-$(uname -m)
 chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
+
+##### Run on usual user
+execute and relogin: `sudo usermod -aG docker $USER`
