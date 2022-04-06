@@ -38,7 +38,7 @@ Or copy it into one of these folders for installing it system-wide:
 
 (might require to make the downloaded file executable with `chmod +x`)
 
-#### Latest now 2.3.3:
+#### Latest now 2.4.1:
 
 For active user:
 
@@ -56,6 +56,6 @@ then:
 
 ```console
 mkdir -p $DOCKER_CONFIG/cli-plugins
-wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/compose/releases/tag/v2.3.3/docker-compose-$(uname -s | tr '[A-Z]' '[a-z]')-$(uname -m)
+wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/compose/releases/tag/v2.4.1/docker-compose-$(uname -s | tr '[A-Z]' '[a-z]')-$(uname -m)
 chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
