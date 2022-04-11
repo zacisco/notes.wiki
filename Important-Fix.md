@@ -9,3 +9,5 @@ nohup "$TEAMS_PATH" "$@" --disable-seccomp-filter-sandbox --disable-namespace-sa
 ```
 but screen sharing don't work with **wayland** in app
 ***
+### Screen Share + Chromium-based Browsers + Wayland
+enable `chrome://flags/#enable-webrtc-pipewire-capturer` flag in features
