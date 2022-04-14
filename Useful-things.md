@@ -95,3 +95,8 @@ if (typeof GM_addStyle != "undefined") {
 })();
 ```
 </details>
+
+## Linux
+### Debian
+#### Run .desktop app with root prompt
+use `Exec=pkexec app_name`
