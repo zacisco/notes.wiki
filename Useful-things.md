@@ -104,6 +104,7 @@ if (typeof GM_addStyle != "undefined") {
 * TopIconsFix
 * EasyScreenCast
 ***
+### Other
 #### MS Teams (official app)
 Edit /usr/bin/teams and modify the line:
 ```
