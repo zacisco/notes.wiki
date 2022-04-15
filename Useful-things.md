@@ -4,6 +4,7 @@
 * [YouTube™ No Buffer - Stop Auto-playing](https://chrome.google.com/webstore/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd?hl=en)
 
 ### Scripts (Grace Monkey/Tampermonkey)
+* [AliExpress Remove localized links](https://greasyfork.org/en/scripts/16734-aliexpress-remove-localized-links)
 * [Stop autoplaying script in chromiun-based browsers](https://greasyfork.org/en/scripts/406420-youtube-click-to-play)
 <details>
   <summary>My wide screen script for web telegram</summary>
@@ -96,7 +97,13 @@ if (typeof GM_addStyle != "undefined") {
 ```
 </details>
 
+***
 ## Linux
+### Gnome
+#### Extentions
+* TopIconsFix
+* EasyScreenCast
+***
 #### MS Teams (official app)
 Edit /usr/bin/teams and modify the line:
 ```
