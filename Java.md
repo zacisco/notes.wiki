@@ -66,10 +66,11 @@ XMLWorker worker = new XMLWorker(css, true);
 XMLParser p = new XMLParser(worker);
 ```
 # Report Libraries/Frameworks
+* [Jasper Reports](https://community.jaspersoft.com)
+  * **Alternative Links**
+    * [Jasper Studio](https://sourceforge.net/projects/jasperstudio/)
+    * [Jasper Libraries](https://sourceforge.net/projects/jasperreports/files/jasperreports/)
 * [Birt](https://eclipse.github.io/birt-website/)
-* [Jasper Reports]() 
-  * [Jasper Studio](https://sourceforge.net/projects/jasperstudio/)
-  * [Jasper Libraries](https://sourceforge.net/projects/jasperreports/files/jasperreports/)
 * [Yet Another Report Generator/YARG](https://github.com/cuba-platform/yarg)
 ## ETL/OLAP/Reports
 * [Pentaho](https://sourceforge.net/projects/pentaho/)
