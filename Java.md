@@ -72,5 +72,6 @@ XMLParser p = new XMLParser(worker);
     * [Jasper Libraries](https://sourceforge.net/projects/jasperreports/files/jasperreports/)
 * [Birt](https://eclipse.github.io/birt-website/)
 * [Yet Another Report Generator/YARG](https://github.com/cuba-platform/yarg) (CUBA/JMIX Platform)
+  * [Output matrix](https://doc.cuba-platform.com/reporting-7.2/template_to_output.html)
 ## ETL/OLAP/Reports
 * [Pentaho](https://sourceforge.net/projects/pentaho/)
