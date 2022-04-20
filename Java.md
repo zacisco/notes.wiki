@@ -76,6 +76,6 @@ XMLParser p = new XMLParser(worker);
 ## ETL/OLAP/Reports
 * [Pentaho](https://sourceforge.net/projects/pentaho/)
 * [FineReport]()
-* [Metabase](https://www.metabase.com/) ([Video](https://www.youtube.com/watch?v=GjFfZvSSG8U))
+* [Metabase](https://www.metabase.com/) ([Video1](https://www.youtube.com/watch?v=GjFfZvSSG8U), [Video2](https://youtu.be/-Rrciw8xuYg))
   * [Metabase Open Source Edition](https://www.metabase.com/start/oss/)
   * [Compare Metabase](https://www.metabase.com/pricing/#compare)
