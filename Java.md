@@ -65,6 +65,7 @@ CssResolverPipeline css = new CssResolverPipeline(cssResolver, html);
 XMLWorker worker = new XMLWorker(css, true);
 XMLParser p = new XMLParser(worker);
 ```
+***
 # Report Libraries/Frameworks
 * [Jasper Reports](https://community.jaspersoft.com)
   * **Alternative Links**
