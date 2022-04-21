@@ -84,4 +84,6 @@ XMLParser p = new XMLParser(worker);
 
 ### Compare
 * [1st - 2015 year](https://www.innoventsolutions.com/comparison-matrix.html)
-* [2dn - 2019 year]()
+* [2dn - 2019 year](https://iopscience.iop.org/article/10.1088/1757-899X/508/1/012129/pdf)
+* [3rd - 2020 year](https://www.baeldung.com/java-reporting-tools-comparison)
+* [4th - 2021 year](https://habr.com/ru/company/unidata/blog/554716/)
