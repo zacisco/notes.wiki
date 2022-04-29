@@ -77,13 +77,9 @@ https://youtu.be/R0-eoLp871s
   * [Изучая Spring - 30 Server-Sent Events](https://www.youtube.com/watch?v=pcgk0kRvJ4c) видео реально сумбурное,но даже некоторые очень интересные моменты раскрывает
 * WebSocket
 ***
-#### Java Distr:
-https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
- 
 #### SO:
-https://stackoverflow.com/questions/53669151/java-11-application-as-lightweight-docker-image
-
-and some info - https://qiita.com/h-r-k-matsumoto/items/1725fc587ce127671560
+* [Java 11 application as lightweight docker image](https://stackoverflow.com/questions/53669151/java-11-application-as-lightweight-docker-)image
+* [How to create a small docker image of openjdk 11](https://qiita.com/h-r-k-matsumoto/items/1725fc587ce127671560)
  
 #### WebFlux
 https://habr.com/ru/post/565698/
