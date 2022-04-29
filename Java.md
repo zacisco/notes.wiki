@@ -1,3 +1,41 @@
+# Info
+### Free and Open Source
+  * AdoptOpenJDK
+  * Amazon Corretto
+  * Azul Zulu
+  * Bck2Brwsr
+  * CACAO
+  * Codename One
+  * DoppioJVM
+  * Eclipse OpenJ9
+  * GraalVM CE
+  * HaikuVM
+  * HotSpot
+  * Jamiga
+  * JamVM
+  * Jelatine JVM
+  * Jikes RVM (Jikes Research Virtual Machine)
+  * JVM.go
+  * Liberica JDK
+  * leJOS
+  * Maxine
+  * Multi-OS Engine
+  * RopeVM
+  * uJVM
+### Proprietary Implementations
+  * Azul Zing JVM
+  * CEE-J
+  * Excelsior JET
+  * GraalVM EE
+  * Imsys AB
+  * JamaicaVM (aicas)
+  * JBlend (Aplix)
+  * MicroJvm (IS2T – Industrial Smart Software Technology)
+  * OJVM
+  * PTC Perc
+  * SAP JVM
+  * Waratek CloudVM for Java
+***
 # Distr
 * [Oracle](https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6)
 * [BellSoft](https://bell-sw.com/pages/downloads/), [Liberica](https://libericajdk.ru/pages/downloads/)
@@ -6,7 +44,7 @@
 ## What XML Parser is using?
 do you have exception: **AbstractMethodError: javax.xml.parsers.DocumentBuilderFactory.setFeature(L/java.lang.String;Z)V**
 
-solve:
+SOLVE:
 ```java
 private static void OutputJaxpImplementationInfo() {
    System.out.println(getJaxpImplementationInfo("DocumentBuilderFactory", DocumentBuilderFactory.newInstance().getClass()));
