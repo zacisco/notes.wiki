@@ -99,7 +99,7 @@ if (typeof GM_addStyle != "undefined") {
 
 ***
 ## Editors
-### Lightweight notetaking and sketching app (Sign PDF)
+### Lightweight notetaking and sketching app (help sign PDF)
 * Xournal
 * [Xournal++](https://xournalpp.github.io/) (fork Xournal)
 ***
