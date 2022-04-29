@@ -109,8 +109,8 @@ if (typeof GM_addStyle != "undefined") {
 ## Linux
 ### Gnome
 #### Extentions
-* TopIconsFix
-* EasyScreenCast
+* [TopIconsFix](https://extensions.gnome.org/extension/1674/topiconsfix/)
+* [EasyScreenCast](https://extensions.gnome.org/extension/690/easyscreencast/)
 ***
 ### Other
 #### MS Teams (official app)
