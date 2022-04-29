@@ -102,6 +102,8 @@ if (typeof GM_addStyle != "undefined") {
 ### Lightweight notetaking and sketching app (help sign PDF)
 * Xournal
 * [Xournal++](https://xournalpp.github.io/) (fork Xournal)
+
+[ProjectLibre](https://www.projectlibre.com/) is alternative MS Project
 ***
 ## Linux
 ### Gnome
