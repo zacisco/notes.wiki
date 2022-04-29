@@ -98,6 +98,11 @@ if (typeof GM_addStyle != "undefined") {
 </details>
 
 ***
+## Editors
+### Lightweight notetaking and sketching app (Sign PDF)
+* Xournal
+* [Xournal++](https://xournalpp.github.io/) (fork Xournal)
+***
 ## Linux
 ### Gnome
 #### Extentions
