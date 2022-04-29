@@ -1,8 +1,13 @@
 #### Malware OpenSource
-
 [LINK](https://docs.google.com/spreadsheets/u/0/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7rBiFE*PO61HLr54xWWFHu7-qvfUg)
 ***
 ### LINKs
+#### Quick Start:
+* [Spting.io](https://start.spring.io/)
+* [Camunda](https://start.camunda.com/)
+* [BPMN.js](https://bpmn.io/) BPMN Editor - JavaScript Library for embeding in frontend
+* [BPMN User Forms](https://demo.bpmn.io/form/s/start) online BPMN Editor
+***
 #### Gradle:
 * [Степан Гончаров — Gradle от A до Я](https://www.youtube.com/watch?v=Yft6h7JkWo0)
 * [Евгений Борисов — Power of Gradle](https://www.youtube.com/watch?v=NZJTYPLb0iE)
@@ -10,7 +15,7 @@
 * [Gradle. Модуль 1. Вступление](https://www.youtube.com/watch?v=0Uucu-9yHwg)
 * [Gradle. Модуль 2](https://www.youtube.com/watch?v=dGSlqsNOkGA)
 * [Gradle. Модуль 3](https://www.youtube.com/watch?v=kx9_bz5k8OY)
-
+***
 https://www.youtube.com/watch?v=7uxROJ1nduk
 
 https://youtu.be/yRnSUDx3Y8k
@@ -50,10 +55,28 @@ https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-ra
 https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR
 
 https://youtu.be/R0-eoLp871s
+***
 #### Kafka:
-* [Про Kafka (основы)](https://youtu.be/-AZOi3kP9Js)
-* [Применение kafka для связи микросервисов на Java Spring Boot](https://youtu.be/ZfbQfUAPVWY) (OTUS)
-
+* Video:
+  * [Про Kafka (основы)](https://youtu.be/-AZOi3kP9Js)
+  * [Применение kafka для связи микросервисов на Java Spring Boot](https://youtu.be/ZfbQfUAPVWY) (OTUS)
+* Articles:
+  * [Apache Kafka для чайников](https://habr.com/ru/post/496182/) нормально объясняются некоторые параметры по конфигурации классов
+  * [Apache Kafka + Spring Boot: Hello, microservices](https://habr.com/ru/post/440400/) похожее,но меньше объяснений
+  * [Spring Boot + Apache Kafka и SSL в Docker контейнере](https://habr.com/ru/post/505720/) тут уже супер настройка через конфиг,а не через классы
+  * [Apache Kafka и тестирование с Kafka Server](https://habr.com/ru/post/527712/) тут можно подсмотреть тесты для кафки
+  * [Как работает Apache Kafka](https://slurm.io/tpost/pnyjznpvr1-apache-kafka-osnovi-tehnologii)
+  * [Apache Kafka](https://itnan.ru/post.php?c=1&p=354486). Некоторые упрощённые для понимания моменты
+***
+#### Notifications Patterns/API
+* [Push API](https://youtu.be/M5sbGvW3S4I)
+* SSE (Server Side Event)
+  * [Part 1](https://www.youtube.com/watch?v=T_JZzdPCkOU)
+  * [Part 2](https://www.youtube.com/watch?v=HoxPgU4lFGE)
+  * [One more (WebFlux)](https://youtu.be/CPXWzdk5OQE)
+  * [Изучая Spring - 30 Server-Sent Events](https://www.youtube.com/watch?v=pcgk0kRvJ4c) видео реально сумбурное,но даже некоторые очень интересные моменты раскрывает
+* WebSocket
+***
 #### Java Distr:
 https://gist.github.com/wavezhang/ba8425f24a968ec9b2a8619d7c2d86a6
  
@@ -64,19 +87,17 @@ and some info - https://qiita.com/h-r-k-matsumoto/items/1725fc587ce127671560
  
 #### WebFlux
 https://habr.com/ru/post/565698/
- 
-#### Camunda BPM
-* https://www.youtube.com/playlist?list=PLmLqPF63bMozWwyXeyclGi48kxbFcDBFL
-* https://www.youtube.com/watch?v=ms7vHUmqKlQ
- 
-#### Zeebe
-* https://habr.com/ru/company/raiffeisenbank/blog/594117/
-* https://habr.com/ru/company/raiffeisenbank/blog/545492/
- 
-#### Quick Start:
-* https://start.spring.io/
-* https://start.camunda.com/
- 
+*** 
+#### BPM
+* [Camunda BPM](https://camunda.com/)
+  * [Теория + практика](https://www.youtube.com/playlist?list=PLmLqPF63bMozWwyXeyclGi48kxbFcDBFL) плейлист
+  * [Применение camunda для оркестрации микросервисов](https://www.youtube.com/watch?v=ms7vHUmqKlQ)
+* [Zeebe](https://stage.zeebe.io/)
+  * [Zeebe и Camunda: сравниваем известные BPM-системы под высокими нагрузками](https://habr.com/ru/company/raiffeisenbank/blog/594117/)
+  * [Выступает DMN, дирижирует ZeeBe: как использовать бизнес-правила в микросервисах](https://habr.com/ru/company/raiffeisenbank/blog/545492/)
+* [Kogito](https://kogito.kie.org/)
+* [Drools](https://www.drools.org/)
+*** 
 #### Crud vs Jpa:
 https://stackoverflow.com/questions/14014086/what-is-difference-between-crudrepository-and-jparepository-interfaces-in-spring
  
@@ -87,9 +108,6 @@ https://www.businessstudio.ru/wiki/docs/v4/doku.php/ru/csdesign/bpmodeling/epc_n
 
 [Keycloak](https://www.keycloak.org/)
 
-* [BPMN.js](https://bpmn.io/)
-* [BPMN User Forms](https://demo.bpmn.io/form/s/start)
-
 #### RPC:
 * [FlatBuffers](https://google.github.io/flatbuffers/)
 * [MsgPack](https://msgpack.org/)
@@ -97,12 +115,6 @@ https://www.businessstudio.ru/wiki/docs/v4/doku.php/ru/csdesign/bpmodeling/epc_n
 * [Thrift](https://thrift.apache.org/)
 
 [gRPC-Gateway](https://grpc-ecosystem.github.io/grpc-gateway/)
-
-#### BPMN:
-* [Camunda](https://camunda.com/)
-* [Zeebe](https://stage.zeebe.io/)
-* [Kogito](https://kogito.kie.org/)
-* [Drools](https://www.drools.org/)
 
 #### Asunc:
 [Vert.x](https://vertx.io/) instead of Spring WebFlux if Spring not used
