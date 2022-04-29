@@ -66,7 +66,7 @@ https://youtu.be/R0-eoLp871s
   * [Spring Boot + Apache Kafka и SSL в Docker контейнере](https://habr.com/ru/post/505720/) тут уже супер настройка через конфиг,а не через классы
   * [Apache Kafka и тестирование с Kafka Server](https://habr.com/ru/post/527712/) тут можно подсмотреть тесты для кафки
   * [Как работает Apache Kafka](https://slurm.io/tpost/pnyjznpvr1-apache-kafka-osnovi-tehnologii)
-  * [Apache Kafka](https://itnan.ru/post.php?c=1&p=354486). Некоторые упрощённые для понимания моменты
+  * [Apache Kafka](https://habr.com/ru/post/354486/). Некоторые упрощённые для понимания моменты
 ***
 #### Notifications Patterns/API
 * [Push API](https://youtu.be/M5sbGvW3S4I)
