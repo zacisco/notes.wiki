@@ -60,8 +60,8 @@ wget -O $DOCKER_CONFIG/cli-plugins/docker-compose https://github.com/docker/comp
 chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 ```
 
-### Run on usual user
-#### Rootless mode (prefered)
+## Run on usual user
+### Rootless mode (prefered)
 
-#### Simple access
+### Simple access
 execute and relogin: `sudo usermod -aG docker $USER`
