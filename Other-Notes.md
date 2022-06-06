@@ -28,29 +28,48 @@
 * [Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
 * [Открытый проект BootJava](https://javaops.ru/view/bootjava)
 
+#### Best Practices
+* [REST API Design Best Practices](https://www.javaguides.net/2018/06/restful-api-design-best-practices.html)
+* [Best Practices for Building Rest Microservices with Spring Boot](https://codeburst.io/spring-boot-rest-microservices-best-practices-2a6e50797115) (REST Api, Exceptions, Models/DTOs, Swagger Design, Status/App monitoring)
+
 #### Spring Boot Exceptions
 * [Guide to Spring Boot REST API Error Handling](https://www.toptal.com/java/spring-boot-rest-api-error-handling)
+* [Strictly REST — API Exception and Error Handling — A Spring @RestControllerAdvice Approach (__NEED ACCOUNT__)](https://sureshkandula.medium.com/strictly-rest-api-exception-and-error-handling-a-spring-restcontrolleradvice-approach-8fbf41a5e697) [source](https://github.com/sureshkvn/strictlyrest/tree/main/src/main/java/com/kandula/strictlyrest/spike/web)
+* [@RestControllerAdvice example in Spring Boot](https://www.bezkoder.com/spring-boot-restcontrolleradvice/)
+* [Spring Boot @ControllerAdvice & @ExceptionHandler example](https://www.bezkoder.com/spring-boot-controlleradvice-exceptionhandler/)
+* [Get Started with Custom Error Handling in Spring Boot](https://auth0.com/blog/get-started-with-custom-error-handling-in-spring-boot-java/)
+* [Custom Error Messages in Spring REST API](https://www.amitph.com/spring-rest-api-custom-error-messages/)
 
 #### Spring Security
 * [Основы работы с Spring Security](https://www.youtube.com/watch?v=7uxROJ1nduk)
 * [Создание Spring Security REST API с использованием JWT токена](https://youtu.be/yRnSUDx3Y8k)
 * [Security микросервисов с помощью Spring, OAuth2, JWT и Service Account](https://habr.com/ru/post/658973/)
 * [Современная JWT-авторизация для веб-приложений на клиенте и сервере](https://www.youtube.com/watch?v=R0-eoLp871s)
+* [Пять простых шагов для понимания JSON Web Tokens (JWT)](https://habr.com/ru/post/340146/)
 
 #### Spring Cloud
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
-
+***
+#### Some Info
+* [PUT vs PATCH](https://ru.stackoverflow.com/a/1070402)
+* [PUT vs PATCH 2](https://ru.stackoverflow.com/a/1057965)
+```
+POST — создание ресурса.
+PUT — замена ресурса целиком.
+PATCH — редактирование ресурса.
+```
+***
 #### Docker
 * [Docker самый простой и понятный туториал](https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi)
 * [Docker - Всё что нужно знать чтобы начать работать с Docker, все основы в одном уроке](https://www.youtube.com/watch?v=I18TNwZ2Nqg)
 * [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
-
+* [5 приёмов уменьшения образа Docker](https://innerlife.io/ru/how-to-minimize-your-docker-image-2/)
+* [ENTRYPOINT vs CMD: назад к основам](https://habr.com/ru/company/southbridge/blog/329138/)
+***
 #### Patterns
 * [CQRS](https://habr.com/ru/post/146429/)
 * [Event Sourcing и CQRS](https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-razrabotki-prilozhenija-na-spring-boot-i-axon-framework/)
-
-https://youtu.be/R0-eoLp871s
 ***
 #### Kafka:
 * Video:
