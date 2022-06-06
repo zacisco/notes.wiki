@@ -50,6 +50,13 @@
 * [Современная JWT-авторизация для веб-приложений на клиенте и сервере](https://www.youtube.com/watch?v=R0-eoLp871s)
 * [Пять простых шагов для понимания JSON Web Tokens (JWT)](https://habr.com/ru/post/340146/)
 
+##### Spring Boot + Keycloak
+* [Keycloak + Spring Boot](https://habr.com/ru/company/reksoft/blog/552346/) полное копирование статьи на версиях спирга 5.4.5+/бута 2.4.4+ не работает
+* [OAuth2 Redirect](https://ravthiru.medium.com/springboot-oauth2-with-keycloak-as-provider-c31b2897e913) (medium)
+* [ResourceService](https://ravthiru.medium.com/springboot-oauth2-with-keycloak-for-bearer-client-3a31f608a78) (medium)
+* [OAuth2](https://www.baeldung.com/spring-security-5-oauth2-login) (baeldung)
+* [Spring Boot Keycloak](https://www.baeldung.com/spring-boot-keycloak) (baeldung)
+
 #### Spring Cloud
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
