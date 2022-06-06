@@ -32,6 +32,9 @@
 * [REST API Design Best Practices](https://www.javaguides.net/2018/06/restful-api-design-best-practices.html)
 * [Best Practices for Building Rest Microservices with Spring Boot](https://codeburst.io/spring-boot-rest-microservices-best-practices-2a6e50797115) (REST Api, Exceptions, Models/DTOs, Swagger Design, Status/App monitoring)
 
+#### Spring Boot REST
+* [Spring Boot REST + Vue](https://www.youtube.com/playlist?list=PLU2ftbIeotGqSTOVNjT4L3Yfy8jatCdhm) есть много разных нюансов,один из них,как один DTO выгружать через разные View - разные поля скрывать/показывать
+
 #### Spring Boot Exceptions
 * [Guide to Spring Boot REST API Error Handling](https://www.toptal.com/java/spring-boot-rest-api-error-handling)
 * [Strictly REST — API Exception and Error Handling — A Spring @RestControllerAdvice Approach (__NEED ACCOUNT__)](https://sureshkandula.medium.com/strictly-rest-api-exception-and-error-handling-a-spring-restcontrolleradvice-approach-8fbf41a5e697) [source](https://github.com/sureshkvn/strictlyrest/tree/main/src/main/java/com/kandula/strictlyrest/spike/web)
