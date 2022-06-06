@@ -17,41 +17,38 @@
 * [Gradle. Модуль 3](https://www.youtube.com/watch?v=kx9_bz5k8OY)
 ***
 ### Spring/Spring Boot
+#### Microservice Architecture
+* [Spring Boot Rest Project Structure](https://stackoverflow.com/questions/40902280/what-is-the-recommended-project-structure-for-spring-boot-rest-projects)
+* [Микросервисная архитектура на современном стеке Java-технологий](https://habr.com/ru/post/431474/)
+* [Переписываем домашний проект на микросервисы (Java, Spring Boot, Gradle)](https://habr.com/ru/post/332482/)
+* [Микросервисы](https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR)
 * [Разработка двух микросервисов на Java Spring Boot](https://www.youtube.com/watch?v=KbQBVMrgsjM) OTUS
 * [Микросервисы со Spring Boot & Spring Cloud (Александр Бармин)](https://www.youtube.com/watch?v=2yAbbsuNBPc)
 * [Spring Boot микросервис для получения акций с Tinkoff API](https://www.youtube.com/watch?v=V9vm38grr6o)
 * [Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
+* [Открытый проект [BootJava](https://javaops.ru/view/bootjava)](https://javaops.ru/view/bootjava/lesson01)
+
+#### Spring Boot Exceptions
+* [Guide to Spring Boot REST API Error Handling](https://www.toptal.com/java/spring-boot-rest-api-error-handling)
 
 #### Spring Security
 * [Основы работы с Spring Security](https://www.youtube.com/watch?v=7uxROJ1nduk)
 * [Создание Spring Security REST API с использованием JWT токена](https://youtu.be/yRnSUDx3Y8k)
 * [Security микросервисов с помощью Spring, OAuth2, JWT и Service Account](https://habr.com/ru/post/658973/)
+* [Современная JWT-авторизация для веб-приложений на клиенте и сервере](https://www.youtube.com/watch?v=R0-eoLp871s)
+
+#### Spring Cloud
+* [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
+* [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
 
 #### Docker
+* [Docker самый простой и понятный туториал](https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi)
 * [Docker - Всё что нужно знать чтобы начать работать с Docker, все основы в одном уроке](https://www.youtube.com/watch?v=I18TNwZ2Nqg)
 * [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
 
-https://javaops.ru/view/bootjava/lesson01
- 
-https://stackoverflow.com/questions/40902280/what-is-the-recommended-project-structure-for-spring-boot-rest-projects
- 
-https://habr.com/ru/post/431474/
-
-https://habr.com/ru/post/332482/
- 
-https://sysout.ru/spring-cloud-api-gateway/
-
-https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16
-
-https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi/#what_is_docker_image
-
-https://www.toptal.com/java/spring-boot-rest-api-error-handling
- 
-https://habr.com/ru/post/146429/
-
-https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-razrabotki-prilozhenija-na-spring-boot-i-axon-framework/
- 
-https://www.youtube.com/playlist?list=PLTeQxFEPAJixjNVcuwmrUbTcO-SD2YEIR
+#### Patterns
+* [CQRS](https://habr.com/ru/post/146429/)
+* [Event Sourcing и CQRS](https://tproger.ru/articles/ispolzovanie-patternov-event-sourcing-i-cqrs-dlja-razrabotki-prilozhenija-na-spring-boot-i-axon-framework/)
 
 https://youtu.be/R0-eoLp871s
 ***
