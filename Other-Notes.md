@@ -17,11 +17,10 @@
 * [Gradle. Модуль 3](https://www.youtube.com/watch?v=kx9_bz5k8OY)
 ***
 ### Spring/Spring Boot
-[Разработка двух микросервисов на Java Spring Boot](https://www.youtube.com/watch?v=KbQBVMrgsjM) OTUS
-[Микросервисы со Spring Boot & Spring Cloud (Александр Бармин)](https://www.youtube.com/watch?v=2yAbbsuNBPc)
-[Spring Boot микросервис для получения акций с Tinkoff API](https://www.youtube.com/watch?v=V9vm38grr6o)
-[Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
-
+* [Разработка двух микросервисов на Java Spring Boot](https://www.youtube.com/watch?v=KbQBVMrgsjM) OTUS
+* [Микросервисы со Spring Boot & Spring Cloud (Александр Бармин)](https://www.youtube.com/watch?v=2yAbbsuNBPc)
+* [Spring Boot микросервис для получения акций с Tinkoff API](https://www.youtube.com/watch?v=V9vm38grr6o)
+* [Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
 
 #### Spring Security
 * [Основы работы с Spring Security](https://www.youtube.com/watch?v=7uxROJ1nduk)
