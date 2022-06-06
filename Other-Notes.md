@@ -16,22 +16,22 @@
 * [Gradle. Модуль 2](https://www.youtube.com/watch?v=dGSlqsNOkGA)
 * [Gradle. Модуль 3](https://www.youtube.com/watch?v=kx9_bz5k8OY)
 ***
-https://www.youtube.com/watch?v=7uxROJ1nduk
+### Spring/Spring Boot
+[Разработка двух микросервисов на Java Spring Boot](https://www.youtube.com/watch?v=KbQBVMrgsjM) OTUS
+[Микросервисы со Spring Boot & Spring Cloud (Александр Бармин)](https://www.youtube.com/watch?v=2yAbbsuNBPc)
+[Spring Boot микросервис для получения акций с Tinkoff API](https://www.youtube.com/watch?v=V9vm38grr6o)
+[Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
 
-https://youtu.be/yRnSUDx3Y8k
 
-https://www.youtube.com/watch?v=KbQBVMrgsjM
+#### Spring Security
+* [Основы работы с Spring Security](https://www.youtube.com/watch?v=7uxROJ1nduk)
+* [Создание Spring Security REST API с использованием JWT токена](https://youtu.be/yRnSUDx3Y8k)
+* [Security микросервисов с помощью Spring, OAuth2, JWT и Service Account](https://habr.com/ru/post/658973/)
 
-https://youtu.be/2yAbbsuNBPc
+#### Docker
+* [Docker - Всё что нужно знать чтобы начать работать с Docker, все основы в одном уроке](https://www.youtube.com/watch?v=I18TNwZ2Nqg)
+* [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
 
-https://youtu.be/V9vm38grr6o
- 
-https://youtu.be/KPLJ0i5Ocws
-
-https://youtu.be/I18TNwZ2Nqg
-
-https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi
- 
 https://javaops.ru/view/bootjava/lesson01
  
 https://stackoverflow.com/questions/40902280/what-is-the-recommended-project-structure-for-spring-boot-rest-projects
