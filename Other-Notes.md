@@ -26,7 +26,7 @@
 * [Микросервисы со Spring Boot & Spring Cloud (Александр Бармин)](https://www.youtube.com/watch?v=2yAbbsuNBPc)
 * [Spring Boot микросервис для получения акций с Tinkoff API](https://www.youtube.com/watch?v=V9vm38grr6o)
 * [Пишем Spring Boot микросервис для деплоя в kubernetes с нуля!](https://www.youtube.com/watch?v=KPLJ0i5Ocws)
-* [Открытый проект [BootJava](https://javaops.ru/view/bootjava)](https://javaops.ru/view/bootjava/lesson01)
+* [Открытый проект BootJava](https://javaops.ru/view/bootjava)
 
 #### Spring Boot Exceptions
 * [Guide to Spring Boot REST API Error Handling](https://www.toptal.com/java/spring-boot-rest-api-error-handling)
