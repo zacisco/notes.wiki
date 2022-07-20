@@ -1,6 +1,10 @@
 # Jenkins
 
 # GitLab
+## Some useful info
+### Integrations VS WebHooks
+* Integrations is preffered - it's ready WebHooks out from box
+* WebHooks - custom requests to user's services
 
 # Troubleshooting
 ## GitLab Integrations
