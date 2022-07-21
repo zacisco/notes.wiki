@@ -130,3 +130,15 @@ XMLParser p = new XMLParser(worker);
 * [2nd - 2019 year](https://iopscience.iop.org/article/10.1088/1757-899X/508/1/012129/pdf)
 * [3rd - 2020 year](https://www.baeldung.com/java-reporting-tools-comparison)
 * [4th - 2021 year](https://habr.com/ru/company/unidata/blog/554716/)
+
+## Spring / Spring Boot
+### Troubleshooting
+#### don't see tables in not default schema
+if you are using _@Query_ annotation in repository and using hikari, add
+```
+spring.datasource.hikari.schema: other_services
+```
+additional to
+```
+spring.jpa.properties.hibernate.default_schema: other_services
+```
