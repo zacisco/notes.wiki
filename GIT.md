@@ -1,3 +1,8 @@
+# Workflows
+* https://blog.programster.org/git-workflows
+* https://medium.com/geekculture/enhanced-working-flow-from-git-flow-github-flow-and-gitlab-flow-9fdb02ef65dd
+* https://yapro.ru/article/6172
+***
 # Create Repo
 ##### Git global setup
 ```
