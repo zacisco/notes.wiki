@@ -132,3 +132,9 @@ https://www.businessstudio.ru/wiki/docs/v4/doku.php/ru/csdesign/bpmodeling/epc_n
 
 #### Asunc:
 [Vert.x](https://vertx.io/) instead of Spring WebFlux if Spring not used
+# Proxy
+## Nginx
+### Config as cors-anywher
+* https://habr.com/ru/post/651253/
+## HAProxy
+## cors-anywhere
