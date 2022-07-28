@@ -165,9 +165,13 @@ hibernate:
 # more info
 logging.level:
   org.hibernate: INFO
-  org.hibernate: INFO
-  org.hibernate: INFO
-  org.hibernate: INFO
+  org.hibernate.SQL: DEBUG
+  org.hibernate.type: TRACE
+  org.hibernate.hql.ast.AST: INFO
+  org.hibernate.tool.hbm2ddl: WARN
+  org.hibernate.hql: DEBUG
+  org.hibernate.cache: INFO
+  org.hibernate.jdbc: DEBUG
   org.hibernate.stat: DEBUG
 ```
 
