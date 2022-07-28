@@ -145,6 +145,7 @@ spring.jpa.properties.hibernate.default_schema: other_services
 ## Hibernate
 ### Useful links
 * [vladmihalcea](https://vladmihalcea.com/)
+* [Николай Алименков repo](https://github.com/xpinjection)
 ### Properties
 #### Performance
 * [JEE Conf](https://jeeconf.com)
