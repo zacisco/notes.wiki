@@ -142,3 +142,25 @@ additional to
 ```
 spring.jpa.properties.hibernate.default_schema: other_services
 ```
+## Hibernate
+### Useful links
+* https://vladmihalcea.com/
+### Properties
+#### Performance
+* [https://jeeconf.com](JEE Conf)
+##### For debug performance
+* Datasource Proxy
+  * [https://github.com/ttddyy/datasource-proxy](Datasource Proxy)
+  * [https://github.com/p6spy/p6spy](p6spy)
+* Queries counting interceptor
+  * [https://github.com/vladmihalcea/db-util](db-util)
+
+* `hibernate.generate_statistics: true` - enable statistics
+* `logging.level.org.hibernate.stat: DEBUG` - more info
+
+* `hibernate.jdbc.fetch_size` - how much batch rows need read from DB. Only for Oracle, you might want to set it since the default fetchSize is just [10](https://vladmihalcea.com/resultset-statement-fetching-with-jdbc-and-hibernate/).
+
+* `hibernate.jdbc.batch_size` - how much operation in batch multiple INSERT, UPDATE, and DELETE statements can be set in a single database call.
+  * `hibernate.order_inserts` - 
+  * `hibernate.order_updates` - 
+
