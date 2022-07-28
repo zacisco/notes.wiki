@@ -180,4 +180,4 @@ logging.level:
 * `hibernate.jdbc.batch_size` - how much operation in batch multiple INSERT, UPDATE, and DELETE statements can be set in a single database call.
   * `hibernate.order_inserts` - 
   * `hibernate.order_updates` - 
-
+* `hibernate.id.optimizer.pooled.preferred: pooled-lo`
