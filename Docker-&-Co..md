@@ -74,3 +74,49 @@ execute and relogin: `sudo usermod -aG docker $USER`
 * [ENTRYPOINT vs CMD: назад к основам](https://habr.com/ru/company/southbridge/blog/329138/)
 ## Kubernates
 * [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
+# Some dockerfiles
+<details>
+  <summary>Universal Java Build and Make Container (Gradle)</summary>
+
+```Dockerfile
+FROM gradle:7.4.2-jdk17-alpine AS build
+#FROM gradle:7.4.2-jdk17 AS build
+COPY --chown=gradle:gradle . /home/gradle/src
+RUN cd /home/gradle/src && gradle build --no-daemon && echo $(ls -1 /home/gradle/src/build/libs/)
+FROM openjdk:17-slim
+#FROM openjdk:17-oracle
+
+RUN mkdir /app
+COPY --from=build /home/gradle/src/build/libs/*.jar /app/
+
+EXPOSE 8080
+
+#ENTRYPOINT ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/app/*.jar"]
+ENTRYPOINT exec java -Djava.security.egd=file:/dev/./urandom -jar /app/*.jar
+```
+</details>
+<details>
+  <summary>Universal NodeJS Build and Make Container with NGINX</summary>
+
+```Dockerfile
+# Stage 1 - build project
+FROM node:18-alpine3.15 as build-deps
+WORKDIR /app
+#COPY package.json yarn.lock ./
+COPY package.json package-lock.json ./
+RUN npm install --legacy-peer-deps
+COPY . ./
+RUN npm run build
+
+# Stage 2 - build server
+FROM nginx:1.12-alpine
+COPY nginx/fullchain.pem /etc/ssl/certs/fullchain.pem
+COPY nginx/privkey.pem /etc/ssl/private/privkey.pem
+COPY nginx/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build-deps /app/build/ /usr/share/nginx/html
+
+EXPOSE 80
+
+CMD ["nginx", "-g", "daemon off;"]
+```
+</details>
