@@ -7,3 +7,4 @@ Welcome to the notes wiki!
 5. [JSONPATH](https://jsonpath.com/) Tool
 6. [YAML <-> PROP converter](https://www.toyaml.com/index.html)
 7. [PlantText UML](https://www.planttext.com/)
+8. [Mermaid Text UML](https://mermaid-js.github.io/mermaid/#/)
