@@ -65,7 +65,7 @@ chmod +x $DOCKER_CONFIG/cli-plugins/docker-compose
 
 ### Simple access
 execute and relogin: `sudo usermod -aG docker $USER`
-
+***
 # Manuals
 ## Docker
 * [Docker самый простой и понятный туториал](https://badcode.ru/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi)
@@ -79,13 +79,30 @@ execute and relogin: `sudo usermod -aG docker $USER`
    * [Docker toolkit: ctop vs lazydocker](https://www.youtube.com/watch?v=KOXHoj4SYAk)
 ## Kubernates
 * [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
+***
+# Troubleshooting
+## Windows: //./pipe/docker_engine: Access is denied.
+```
+$env:DOCKER_HOST="tcp://0.0.0.0:2375"
+docker ps
+```
+or
+```
+$env:DOCKER_HOST="tcp://localhost:2375"
+docker ps
+```
+Since version 17.03.1-ce-win12 (12058) you must check Expose daemon on tcp://localhost:2375 without TLS if you use Docker for Windows and connecting via TCP
+
+or
+* [Run Linux and Windows Containers on Windows 10](https://stefanscherer.github.io/run-linux-and-windows-containers-on-windows-10/)
+***
 # Some dockerfiles
 <details>
   <summary>Universal Java Build and Make Container (Gradle)</summary>
 
 ```Dockerfile
-FROM gradle:7.4.2-jdk17-alpine AS build
-#FROM gradle:7.4.2-jdk17 AS build
+FROM gradle:jdk17-alpine AS build
+#FROM gradle:jdk17 AS build
 COPY --chown=gradle:gradle . /home/gradle/src
 RUN cd /home/gradle/src && gradle build --no-daemon && echo $(ls -1 /home/gradle/src/build/libs/)
 FROM openjdk:17-slim
