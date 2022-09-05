@@ -12,3 +12,8 @@
   * [Apache Kafka и тестирование с Kafka Server](https://habr.com/ru/post/527712/) тут можно подсмотреть тесты для кафки
   * [Как работает Apache Kafka](https://slurm.io/tpost/pnyjznpvr1-apache-kafka-osnovi-tehnologii)
   * [Apache Kafka](https://habr.com/ru/post/354486/). Некоторые упрощённые для понимания моменты
+  * [Guide to Setting Up Apache Kafka Using Docker](https://www.baeldung.com/ops/kafka-docker-setup)
+## In Docker (configs example)
+* [Running an Apache Kafka cluster easily using Docker](https://dimosr.github.io/kafka-docker/)
+* [Отказоустойчивый Kafka кластер в Docker](https://dotsandbrackets.com/highly-available-kafka-cluster-docker-ru/)
+* [one more config](https://github.com/confluentinc/schema-registry/issues/871#issuecomment-852971549)
