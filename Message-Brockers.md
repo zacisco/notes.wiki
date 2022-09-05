@@ -1,4 +1,5 @@
 # Kafka
+* [Apache Kafka: что это и как работает](https://hardsoftskills.by/blog-apache-kafka)
 ## Tutorials
 * Video:
   * [Основы работы с Kafka с Павлом Вейником](https://youtu.be/PtFTGQG2LwA)
