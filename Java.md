@@ -185,4 +185,6 @@ logging.level:
 ***
 ## Helpful links
 * [Ultimate Guide for Reading Files in Java (Benchmarks)](https://funnelgarden.com/java_read_file/)
-* [How to Read Files Easily and Fast](https://www.happycoders.eu/java/how-to-read-files-easily-and-fast/)
+* Java Files Tutorial
+  * [How to Read Files Easily and Fast [Part 1]](https://www.happycoders.eu/java/how-to-read-files-easily-and-fast/)
+  * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)
