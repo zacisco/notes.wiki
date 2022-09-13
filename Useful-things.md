@@ -2,6 +2,7 @@
 
 ### Extentions
 * [YouTube™ No Buffer - Stop Auto-playing](https://chrome.google.com/webstore/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd?hl=en)
+* [Advanced REST client (Chrome)](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
 
 ### Scripts (Grace Monkey/Tampermonkey)
 * [AliExpress Remove localized links](https://greasyfork.org/en/scripts/16734-aliexpress-remove-localized-links)
