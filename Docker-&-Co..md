@@ -72,6 +72,7 @@ execute and relogin: `sudo usermod -aG docker $USER`
 * [Docker - Всё что нужно знать чтобы начать работать с Docker, все основы в одном уроке](https://www.youtube.com/watch?v=I18TNwZ2Nqg)
 * [5 приёмов уменьшения образа Docker](https://innerlife.io/ru/how-to-minimize-your-docker-image-2/)
 * [ENTRYPOINT vs CMD: назад к основам](https://habr.com/ru/company/southbridge/blog/329138/)
+* [Работа с сетью (Networking) в Docker](https://linux-notes.org/rabota-s-setju-networking-v-docker/)
 * Docker (letsCode)
    * [Просто о контейнеризации](https://www.youtube.com/watch?v=Sa7uOGczoHc)
    * [Свои контейнеры и сборка на DockerHub](https://www.youtube.com/watch?v=Lu1ziKbQYIQ)
