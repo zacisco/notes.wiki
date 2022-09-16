@@ -133,6 +133,9 @@ https://www.businessstudio.ru/wiki/docs/v4/doku.php/ru/csdesign/bpmodeling/epc_n
 ```bash
 #!/bin/bash
 
+# Clear command
+# find path -name mask -mtime days -exec rm {} \;
+
 # For docker
 # docker exet -it <container> pg_dump -U user db_name | gzip > /path/file_$(date +'%Y-%m-%d_%H-%M').sql.gz
 
