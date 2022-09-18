@@ -30,6 +30,8 @@
 * [Создание Spring Security REST API с использованием JWT токена](https://youtu.be/yRnSUDx3Y8k)
 * [Security микросервисов с помощью Spring, OAuth2, JWT и Service Account](https://habr.com/ru/post/658973/)
 * [Современная JWT-авторизация для веб-приложений на клиенте и сервере](https://www.youtube.com/watch?v=R0-eoLp871s)
+* [OAuth 2.0 краткая справка, основные термины, примеры использования](https://habr.com/ru/company/dododev/blog/520046/)
+* [Подходы к контролю доступа: RBAC vs. ABAC](https://habr.com/ru/company/custis/blog/248649/)
 * [Пять простых шагов для понимания JSON Web Tokens (JWT)](https://habr.com/ru/post/340146/)
 * [Spring Security – Map Authorities from JWT](https://www.baeldung.com/spring-security-map-authorities-jwt)
 
