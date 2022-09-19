@@ -89,4 +89,6 @@ root@example:~# locate readme.txt
 * [Formatting (SO)](https://askubuntu.com/questions/528928/how-to-do-underline-bold-italic-strikethrough-color-background-and-size-i)
 * [Colors and formatting (ANSI/VT100 Control sequences)](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
 ### man page/help for bash scripts
-[by hand or some tools](https://unix.stackexchange.com/a/34517)
+* [by hand or some tools](https://unix.stackexchange.com/a/34517)
+### Parse command line args
+* [How to Parse](https://stackabuse.com/how-to-parse-command-line-arguments-in-bash/)
