@@ -12,4 +12,6 @@
 ## Change Edition
 1. `DISM /Online /Get-TargetEditions`
 2. `DISM /Online /Set-Edition:<edition from previous list> /ProductKey:<GVLK> /AcceptEula`
+## Helpful links
+* [SLMGR](https://ab57.ru/cmdlist/slmgr.html)
 ***
