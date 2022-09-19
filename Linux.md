@@ -84,3 +84,7 @@ root@example:~# whereis uptime
 ```
 root@example:~# locate readme.txt
 ```
+## Bash
+### Text formatting
+* [Formatting (SO)](https://askubuntu.com/questions/528928/how-to-do-underline-bold-italic-strikethrough-color-background-and-size-i)
+* [Colors and formatting (ANSI/VT100 Control sequences)](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
