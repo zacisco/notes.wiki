@@ -88,3 +88,5 @@ root@example:~# locate readme.txt
 ### Text formatting
 * [Formatting (SO)](https://askubuntu.com/questions/528928/how-to-do-underline-bold-italic-strikethrough-color-background-and-size-i)
 * [Colors and formatting (ANSI/VT100 Control sequences)](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
+### bash help man page
+[by hand or some tools](https://unix.stackexchange.com/a/34517)
