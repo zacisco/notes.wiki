@@ -1,5 +1,7 @@
 Welcome to the notes wiki!
 
+0. [RELOCATION](https://geecko.notion.site/2413c065f6cb42d0bf255170ccd2e04c)
+
 1. [Retrovawe Radio](https://retrowave.ru/)
 2. [Semantle](https://semantle.novalis.org/)
 3. [Regex 101](https://regex101.com/), [Regex Tips](https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B5_%D0%B2%D1%8B%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)
