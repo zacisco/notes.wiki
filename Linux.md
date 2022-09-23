@@ -92,3 +92,28 @@ root@example:~# locate readme.txt
 * [by hand or some tools](https://unix.stackexchange.com/a/34517)
 ### Parse command line args
 * [How to Parse](https://stackabuse.com/how-to-parse-command-line-arguments-in-bash/)
+### Delete history
+#### Simple
+```bash
+for h in $(seq $from $to); do history -d $from; done
+```
+#### Script
+##### Del function from-to and del command call
+```bash
+histdel() {
+  for h in $(seq $1 $2); do
+    history -d $1
+  done
+  history -d $(history 1 | awk '{print $1}')
+}
+```
+##### Del N last entries with Del func
+```bash
+histdeln() {
+  # Get the current history number
+  n=$(history 1 | awk '{print $1}')
+
+  # Call histdel with the appropriate range
+  histdel $(( $n - $1 )) $(( $n - 1 ))
+}
+```
