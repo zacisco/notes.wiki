@@ -159,7 +159,7 @@ spring.jpa.properties.hibernate.default_schema: other_services
 * Queries counting interceptor
   * [db-util](https://github.com/vladmihalcea/db-util)
 
-```
+```yaml
 jpa.show-sql: true
 hibernate:
   generate_statistics: true # enable statistics
@@ -184,7 +184,10 @@ logging.level:
 * `hibernate.jdbc.batch_size` - how much operation in batch multiple INSERT, UPDATE, and DELETE statements can be set in a single database call.
   * `hibernate.order_inserts` - 
   * `hibernate.order_updates` - 
-* `hibernate.id.optimizer.pooled.preferred: pooled-lo`
+#### Sequence Optimization
+* [Hibernate pooled and pooled-lo identifier generators](https://vladmihalcea.com/hibernate-hidden-gem-the-pooled-lo-optimizer/)
+* [Hibernate's table generator optimizers](https://lumme.dev/2022/04/03/hibernate-table-generator-optimizers.html)
+* `spring.jpa.properties.hibernate.id.optimizer.pooled.preferred: pooled-lo` or `hibernate.id.optimizer.pooled.preferred: pooled-lo`
 ***
 ## Helpful links
 * [Ultimate Guide for Reading Files in Java (Benchmarks)](https://funnelgarden.com/java_read_file/)
