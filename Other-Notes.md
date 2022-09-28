@@ -129,15 +129,5 @@ https://www.businessstudio.ru/wiki/docs/v4/doku.php/ru/csdesign/bpmodeling/epc_n
 ## cors-anywhere
 ***
 # SOOOOOOOME
-## PG Docker Backup
-```bash
-#!/bin/bash
-
-# Clear command
-# find path -name mask -mtime days -exec rm {} \;
-
-# For docker
-# docker exet -it <container> pg_dump -U user db_name | gzip > /path/file_$(date +'%Y-%m-%d_%H-%M').sql.gz
-
-exit $?
-```
+### Dynamic Front
+* [JSON Schema](https://rjsf-team.github.io/react-jsonschema-form/)
