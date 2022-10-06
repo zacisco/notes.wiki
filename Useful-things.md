@@ -1,5 +1,7 @@
-## For Browsers
-
+# Postman
+* [Postman Tricks and Tips](https://www.postman.com/praveendvd-public/workspace/postman-tricks-and-tips/)
+***
+# For Browsers
 ### Extentions
 * [YouTube™ No Buffer - Stop Auto-playing](https://chrome.google.com/webstore/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd?hl=en)
 #### For Devs REST API Test
