@@ -144,6 +144,7 @@ spring.jpa.properties.hibernate.default_schema: other_services
 ```
 ## Helpful info
 * [@ConfigurationProperties vs. @Value](https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.external-config.typesafe-configuration-properties.vs-value-annotation)
+* [Валидация данных при помощи Bean Validation API](https://alexkosarev.name/2018/07/30/bean-validation-api/)
 ***
 # Hibernate
 ## Useful links
