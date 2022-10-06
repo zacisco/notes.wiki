@@ -1,21 +1,7 @@
-# Postman
-* [Postman Tricks and Tips](https://www.postman.com/praveendvd-public/workspace/postman-tricks-and-tips/)
-***
 # For Browsers
-### Extentions
+## Extentions
 * [YouTube™ No Buffer - Stop Auto-playing](https://chrome.google.com/webstore/detail/youtube-no-buffer-stop-au/afgfpcfjdgakemlmlgadojdfnejkpegd?hl=en)
-#### For Devs REST API Test
-* [HoppScotch (aka Web Postman)](https://hoppscotch.io/), [GitHub Repo](https://github.com/hoppscotch/hoppscotch)
-* [HoppScotch Chrome Ext](https://chrome.google.com/webstore/detail/hoppscotch-browser-extens/amknoiejhlmhancpahfcfcfhllgkpbld)
-* [HoppScotch Firefox Ext](https://addons.mozilla.org/en-US/firefox/addon/hoppscotch/)
-##### Chrome
-* [Advanced REST client (Chrome)](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
-* [Talend API Tester - Free Edition](https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm)
-##### Firefox
-* [RESTClient, a debugger for RESTful web services.](https://addons.mozilla.org/en-US/firefox/addon/restclient/)
-* [RESTED](https://addons.mozilla.org/en-US/firefox/addon/rested/)
-
-### Scripts (Grace Monkey/Tampermonkey)
+## Scripts (Grace Monkey/Tampermonkey)
 * [AliExpress Remove localized links](https://greasyfork.org/en/scripts/16734-aliexpress-remove-localized-links)
 * [Stop autoplaying script in chromiun-based browsers](https://greasyfork.org/en/scripts/406420-youtube-click-to-play)
 <details>
