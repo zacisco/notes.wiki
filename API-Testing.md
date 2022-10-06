@@ -29,7 +29,16 @@ if (idx > -1 && idx < res.length) {
     pm.collectionVariables.set('idx', ++idx);
     postman.setNextRequest(pm.info.requestId);
 }
-throw new Error('halt');
+```
+</details>
+<details>
+  <summary>Tests section</summary>
+
+```JavaScript
+let idx = pm.collectionVariables.get('idx');
+let res = pm.collectionVariables.get('response');
+if (idx > -1 && idx >= res.length)
+    postman.setNextRequest(null);
 ```
 </details>
 
