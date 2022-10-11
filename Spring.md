@@ -41,10 +41,12 @@
 * [ResourceService](https://ravthiru.medium.com/springboot-oauth2-with-keycloak-for-bearer-client-3a31f608a78) (medium)
 * [OAuth2](https://www.baeldung.com/spring-security-5-oauth2-login) (baeldung)
 * [Spring Boot Keycloak](https://www.baeldung.com/spring-boot-keycloak) (baeldung)
-
+https://www.youtube.com/watch?v=v3eQCIWLYOw
 #### Spring Cloud
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
+#### Тестирование
+* https://www.youtube.com/watch?v=v3eQCIWLYOw - Хороший туториал по либе для работы с контейнерами докера в java коде. Нужна чтобы поднимать базу в момент тестов (чтобы не портить боевую базу).
 ***
 #### Some Info
 * [PUT vs PATCH](https://ru.stackoverflow.com/a/1070402)
