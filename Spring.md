@@ -46,6 +46,10 @@ https://www.youtube.com/watch?v=v3eQCIWLYOw
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
 #### Тестирование
+* [Тестирование вместе с Spring Boot. Часть 1](https://otus.ru/nest/post/428/)
+* [Тестирование вместе с Spring Boot. Часть 2](https://otus.ru/nest/post/429/)
+* [Spring Boot: интеграционное тестирование с Spring Testing](https://www.youtube.com/watch?v=Lnc3o8cCwZY)
+* [Spring Boot: модульное тестирование и подмена (mock object)](https://www.youtube.com/watch?v=QrSR1fm9JwA)
 * https://www.youtube.com/watch?v=v3eQCIWLYOw - Хороший туториал по либе для работы с контейнерами докера в java коде. Нужна чтобы поднимать базу в момент тестов (чтобы не портить боевую базу).
 ***
 #### Some Info
