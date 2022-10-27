@@ -75,7 +75,7 @@ PATCH — редактирование ресурса.
 * WebSocket
 ***
 #### SO:
-* [Java 11 application as lightweight docker image](https://stackoverflow.com/questions/53669151/java-11-application-as-lightweight-docker-)image
+* [Java 11 application as lightweight docker image](https://stackoverflow.com/questions/53669151/java-11-application-as-lightweight-docker-)
 * [How to create a small docker image of openjdk 11](https://qiita.com/h-r-k-matsumoto/items/1725fc587ce127671560)
  
 #### WebFlux
