@@ -51,6 +51,7 @@ https://www.youtube.com/watch?v=v3eQCIWLYOw
 * [Spring Boot: интеграционное тестирование с Spring Testing](https://www.youtube.com/watch?v=Lnc3o8cCwZY)
 * [Spring Boot: модульное тестирование и подмена (mock object)](https://www.youtube.com/watch?v=QrSR1fm9JwA)
 * [Библиотека Test Containers для подгрузки тестовой базы](https://www.youtube.com/watch?v=v3eQCIWLYOw) - Хороший туториал по либе для работы с контейнерами докера в java коде. Нужна чтобы поднимать базу в момент тестов (чтобы не портить боевую базу).
+* [Евгений Борисов, Кирилл Толкачев — Проклятие Spring Test](https://www.youtube.com/watch?v=7mZqJShu_3c)
 ***
 #### Some Info
 * [PUT vs PATCH](https://ru.stackoverflow.com/a/1070402)
