@@ -1,13 +1,7 @@
-#### Malware OpenSource
+# Malware OpenSource
 [LINK](https://docs.google.com/spreadsheets/u/0/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7rBiFE*PO61HLr54xWWFHu7-qvfUg)
 ***
 ### LINKs
-#### Quick Start:
-* [Spting.io](https://start.spring.io/)
-* [Camunda](https://start.camunda.com/)
-* [BPMN.js](https://bpmn.io/) BPMN Editor - JavaScript Library for embeding in frontend
-* [BPMN User Forms](https://demo.bpmn.io/form/s/start) online BPMN Editor
-***
 #### Gradle:
 * [Степан Гончаров — Gradle от A до Я](https://www.youtube.com/watch?v=Yft6h7JkWo0)
 * [Евгений Борисов — Power of Gradle](https://www.youtube.com/watch?v=NZJTYPLb0iE)
