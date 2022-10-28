@@ -2,14 +2,6 @@
 [LINK](https://docs.google.com/spreadsheets/u/0/d/1H3xPB4PgWeFcHjZ7NOPtrcya_Ua4jUolWm-7z9-jSpQ/htmlview?pru=AAABf7rBiFE*PO61HLr54xWWFHu7-qvfUg)
 ***
 ### LINKs
-#### Gradle:
-* [Степан Гончаров — Gradle от A до Я](https://www.youtube.com/watch?v=Yft6h7JkWo0)
-* [Евгений Борисов — Power of Gradle](https://www.youtube.com/watch?v=NZJTYPLb0iE)
-* [Как подружиться с Gradle](https://www.youtube.com/watch?v=WOBok2u-SL8)
-* [Gradle. Модуль 1. Вступление](https://www.youtube.com/watch?v=0Uucu-9yHwg)
-* [Gradle. Модуль 2](https://www.youtube.com/watch?v=dGSlqsNOkGA)
-* [Gradle. Модуль 3](https://www.youtube.com/watch?v=kx9_bz5k8OY)
-***
 #### Some Info
 * [PUT vs PATCH](https://ru.stackoverflow.com/a/1070402)
 * [PUT vs PATCH 2](https://ru.stackoverflow.com/a/1057965)
@@ -38,16 +30,6 @@ PATCH — редактирование ресурса.
  
 #### WebFlux
 https://habr.com/ru/post/565698/
-*** 
-#### BPM
-* [Camunda BPM](https://camunda.com/)
-  * [Теория + практика](https://www.youtube.com/playlist?list=PLmLqPF63bMozWwyXeyclGi48kxbFcDBFL) плейлист
-  * [Применение camunda для оркестрации микросервисов](https://www.youtube.com/watch?v=ms7vHUmqKlQ)
-* [Zeebe](https://stage.zeebe.io/)
-  * [Zeebe и Camunda: сравниваем известные BPM-системы под высокими нагрузками](https://habr.com/ru/company/raiffeisenbank/blog/594117/)
-  * [Выступает DMN, дирижирует ZeeBe: как использовать бизнес-правила в микросервисах](https://habr.com/ru/company/raiffeisenbank/blog/545492/)
-* [Kogito](https://kogito.kie.org/)
-* [Drools](https://www.drools.org/)
 *** 
 #### Crud vs Jpa:
 https://stackoverflow.com/questions/14014086/what-is-difference-between-crudrepository-and-jparepository-interfaces-in-spring
