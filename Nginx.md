@@ -1,0 +1,2 @@
+# Docker + SSL
+`docker run -d --restart always --name api-gateway -p 80:80 -v /home/admin-evan/containers/api-gw/nginx.conf:/etc/nginx/conf.d/default.conf -v /home/admin-evan/containers/api-gw/.htpasswd:/.htpasswd -v /etc/letsencrypt/live/lkk.dnc.su/fullchain.pem:/etc/ssl/certs/fullchain.pem -v /etc/letsencrypt/live/lkk.dnc.su/privkey.pem:/etc/ssl/private/privkey.pem nginx`
