@@ -1,4 +1,27 @@
 # Jenkins
+## Docker
+```Dockerfile
+FROM jenkins/jenkins:lts-jdk17
+
+USER root
+
+RUN apt-get update && \
+    apt-get install -y \
+    apt-transport-https \
+    software-properties-common
+
+# Docker
+RUN curl -fsSL https://download.docker.com/linux/ubuntu/gpg | apt-key add - && \
+    add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu xenial stable" && \
+    apt-get update && apt-get install -y docker-ce && \
+    usermod -aG docker,staff jenkins
+
+# Set SUID to run docker as root
+RUN chmod g+s /usr/bin/docker
+
+USER jenkins
+```
+`docker run -d -p 9999:8080 -p 50001:50000 --name jenkins -v /custom/jenkins_data/:/var/jenkins_home/ -v /var/run/docker.sock:/var/run/docker.sock jenkins`
 ## Settings
 ### CI/CD
 1. Manage Jenkins
