@@ -9,4 +9,10 @@
   * [Выступает DMN, дирижирует ZeeBe: как использовать бизнес-правила в микросервисах](https://habr.com/ru/company/raiffeisenbank/blog/545492/)
 * [Kogito](https://kogito.kie.org/)
 * [Drools](https://www.drools.org/)
-*** 
+***
+# Camunda BPM
+## REST API
+### through Curl
+Deployment:
+`curl -X POST -F deployment-name=_NAME_ -F filename=@/path/to/file URL`
+***
