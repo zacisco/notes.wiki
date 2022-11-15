@@ -14,5 +14,7 @@
 ## REST API
 ### through Curl
 Deployment:
-`curl -X POST -F deployment-name=_NAME_ -F filename=@/path/to/file URL`
+```shell
+curl -X POST -F deployment-name=_NAME_ -F filename=@/path/to/file URL
+```
 ***
