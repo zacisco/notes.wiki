@@ -11,3 +11,4 @@ Welcome to the notes wiki!
 7. [YAML <-> PROP converter](https://www.toyaml.com/index.html)
 8. [PlantText UML](https://www.planttext.com/)
 9. [Mermaid Text UML](https://mermaid-js.github.io/mermaid/#/)
+10. [Useful copy text to VDS without copy/paste](https://pypi.org/project/keyboard/)
