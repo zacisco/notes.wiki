@@ -44,6 +44,7 @@ Not to confuse with the regex slash `\`, In nginx the forward slash `/` is used 
 # -----------------------------------------------------------------------------------------
 ```
 ## Other regex chars
+Here is a non exhaustive list of regex expression that can be used
 ```
 # -----------------------------------------------------------------------------------------
 #     ~     : Enable regex mode for location (in regex ~ mean case-sensitive match)
