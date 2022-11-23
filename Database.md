@@ -3,3 +3,4 @@
 
 # Helpful info
 * [Schema.org](https://schema.org)
+* [PG Tools without PG DB](https://dba.stackexchange.com/questions/193023/pg-dump-without-postgresql)
