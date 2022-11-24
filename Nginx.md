@@ -1,5 +1,6 @@
 # Docker + SSL
 `docker run -d --restart always --name api-gateway -p 80:80 -p 443:443 -v /path/to/file/nginx.conf:/etc/nginx/conf.d/default.conf -v /path/to/file/.htpasswd:/.htpasswd -v /etc/letsencrypt/live/domain/fullchain.pem:/etc/ssl/certs/fullchain.pem -v /etc/letsencrypt/live/domain/privkey.pem:/etc/ssl/private/privkey.pem nginx`
+***
 # Regex
 ## Nginx location
 Nginx location block section have a search order, a modifier, an implicit match type and an implicit switch to whether stop the search on match or not. the following array describe it for regex.
@@ -94,3 +95,14 @@ Here is a non exhaustive list of regex expression that can be used
   }
 ```
 [source](https://linuxize.com/post/nginx-reverse-proxy/)
+***
+# Restricting Access with HTTP Basic Authentication
+1. Password file creation utility such as `apache2-utils` (Debian, Ubuntu) or `httpd-tools` (RHEL/CentOS/Oracle Linux).
+2. `htpasswd -B -b -c /path/to/file user password` - create file with _user_ and _password_
+    * `htpasswd -B -b /path/to/file user password` - add _user_ and _password_ to file
+3. Add next to your's nginx.conf:
+```nginx
+auth_basic           "Administrator’s Area"; # any message text for secured page
+auth_basic_user_file /path/to/file;
+```
+[Source](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/)
