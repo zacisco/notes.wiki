@@ -39,3 +39,16 @@ git remote add origin https://host/path/project.git
 git push -u origin --all
 git push -u origin --tags
 ```
+# Restore Branch/Commits
+1. run this command:
+```
+git fsck --full --no-reflogs --unreachable --lost-found | grep commit | cut -d\  -f3 | xargs -n 1 git log -n 1 --pretty=oneline > .git/lost-found.txt
+```
+2. get hash in 1st line from `.git/lost-found.txt` and run next command:
+```
+git checkout -b <your-branch> <sha>
+```
+3. ...
+4. PROFIT (restore branch with all commits in it)
+
+[source](https://stackoverflow.com/questions/3640764/can-i-recover-a-branch-after-its-deletion-in-git)
