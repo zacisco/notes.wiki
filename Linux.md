@@ -117,3 +117,6 @@ histdeln() {
   histdel $(( $n - $1 )) $(( $n - 1 ))
 }
 ```
+***
+## Troubleshooting
+1. [Переключение раскладки в TTY.](https://linuxoid85.github.io/LinuxSovet/stats/LFS/keyboard-lfs.html)
