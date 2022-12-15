@@ -190,6 +190,7 @@ spring.jpa.properties.hibernate.default_schema: other_services
 ## Helpful info
 * [@ConfigurationProperties vs. @Value](https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.external-config.typesafe-configuration-properties.vs-value-annotation)
 * [Валидация данных при помощи Bean Validation API](https://alexkosarev.name/2018/07/30/bean-validation-api/)
+* [Injecting HTTP Headers in Spring Rest Controller](https://justamonad.com/injecting-headers-in-spring-rest-controller-requestheader/)
 ***
 # Hibernate
 ## Useful links
