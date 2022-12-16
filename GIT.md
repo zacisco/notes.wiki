@@ -42,7 +42,7 @@ git push -u origin --tags
 # Restore Branch/Commits
 1. run this command:
 ```
-git fsck --full --no-reflogs --unreachable --lost-found | grep commit | cut -d\  -f3 | xargs -n 1 git log -n 1 --pretty=oneline > .git/lost-found.txt
+git fsck --full --no-reflogs --unreachable --lost-found | grep commit | cut -d\  -f3 | xargs -n 1 git log -n 1 --date=format-local:'%Y-%m-%d %H:%M:%S' --pretty=reference > .git/lost-found.txt
 ```
 2. get hash in 1st line from `.git/lost-found.txt` and run next command:
 ```
