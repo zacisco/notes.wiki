@@ -151,7 +151,7 @@ XMLParser p = new XMLParser(worker);
 * [Spring Boot REST + Vue](https://www.youtube.com/playlist?list=PLU2ftbIeotGqSTOVNjT4L3Yfy8jatCdhm) есть много разных нюансов,один из них,как один DTO выгружать через разные View - разные поля скрывать/показывать
 
 ## Spring Boot Exceptions
-* [CUSTOM Spring Boot error handled LIB](https://wimdeblauwe.github.io/error-handling-spring-boot-starter/current/)
+* [CUSTOM Spring Boot error handling LIB](https://wimdeblauwe.github.io/error-handling-spring-boot-starter/current/)
 * [Guide to Spring Boot REST API Error Handling](https://www.toptal.com/java/spring-boot-rest-api-error-handling)
 * [Strictly REST — API Exception and Error Handling — A Spring @RestControllerAdvice Approach (__NEED ACCOUNT__)](https://sureshkandula.medium.com/strictly-rest-api-exception-and-error-handling-a-spring-restcontrolleradvice-approach-8fbf41a5e697) [source](https://github.com/sureshkvn/strictlyrest/tree/main/src/main/java/com/kandula/strictlyrest/spike/web)
 * [@RestControllerAdvice example in Spring Boot](https://www.bezkoder.com/spring-boot-restcontrolleradvice/)
