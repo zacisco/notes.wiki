@@ -193,6 +193,48 @@ spring.jpa.properties.hibernate.default_schema: other_services
 * [Валидация данных при помощи Bean Validation API](https://alexkosarev.name/2018/07/30/bean-validation-api/)
 * [Injecting HTTP Headers in Spring Rest Controller](https://justamonad.com/injecting-headers-in-spring-rest-controller-requestheader/)
 ***
+# Logging
+## Loggers
+* logging (pure Java)
+* log4j > log4j2
+* Logback (used with SLF4J)
+* SLF4J (simple logging facade for java)
+
+![<img src="https://user-images.githubusercontent.com/2534400/208764178-421678ee-0ab0-46fa-b7dd-5f50b3e4e5c9.png" width="500px">](https://user-images.githubusercontent.com/2534400/208764178-421678ee-0ab0-46fa-b7dd-5f50b3e4e5c9.png)
+## Levels
+![<img src="https://user-images.githubusercontent.com/2534400/208762216-826d41d4-a96d-488f-a15d-2e175a9082a9.png" width="500px">](https://user-images.githubusercontent.com/2534400/208762216-826d41d4-a96d-488f-a15d-2e175a9082a9.png)
+* ALL – The ALL has the lowest possible rank and is intended to turn on all logging. => All logging.
+* TRACE – The TRACE Level designates finer-grained informational events than the DEBUG => Fine.
+* DEBUG – The DEBUG Level designates fine-grained informational events that are most useful to debug an application. => Debugging.
+* INFO – The INFO level designates informational messages that highlight the progress of the application at coarse-grained level. => Highlight information.
+* WARN – The WARN level designates potentially harmful situations. => Warning.
+* ERROR – The ERROR level designates error events that might still allow the application to continue running. => Error.
+* FATAL – The FATAL level designates very severe error events that will presumably lead the application to abort. => Critical error.
+* OFF – The OFF has the highest possible rank and is intended to turn off logging. => Disable logging.
+
+### Setting the output pattern
+```
+%m: Outputs log contents
+%p: Outputs priority such as debug, info, warn, error, fatal, etc.
+%r: Outputs elapsed time in milliseconds from application start to event occurrence
+%c: Outputs package
+%c{ n}: Reversely output as many packages as n (number) from the bottom.
+Example) When %c{2}, abc is output as bc.
+%n: Output newline character. Output \r\n or \n depending on platform.
+%d: Event occurrence date output (It slows down the execution speed of the program.)
+Ex) %d{HH:mm:ss} or %d{dd MMMM yyyy HH:mm:ss}
+%C: Caller's class name output
+example ) When %C{2}, abcTestClass is output as c.TestClass.
+%M: method name.
+%F: Program file name.
+%l: information of caller
+%L: number of lines of caller
+%x: Nested diagnostic context (NDC)
+associated with the thread %X: Mapped diagnostic context (MDC) associated with the thread
+%%: Display
+%t: Thread name
+```
+***
 # Hibernate
 ## Useful links
 * [vladmihalcea](https://vladmihalcea.com/)
