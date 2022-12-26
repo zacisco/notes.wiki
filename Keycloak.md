@@ -1,3 +1,5 @@
+# Docker
+[quay.io](https://quay.io/repository/keycloak/keycloak?tab=tags)
 # User Federation
 ## LDAP Config
 ## LDAPS Config
@@ -6,4 +8,4 @@
 2. [article](https://habr.com/ru/company/southbridge/blog/661209/)
 # Useful info
 ## Enable HTTP instead of HTTPS
-`KC_HOSTNAME_STRICT_HTTPS=false`
+`KC_HOSTNAME_STRICT_HTTPS=false` from [source](https://keycloak.discourse.group/t/kc-17-quarkus-how-to-disable-https-for-admin-endpoints/14249/5)
