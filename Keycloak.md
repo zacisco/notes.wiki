@@ -10,7 +10,7 @@
 ## Custom Theme
 ## Localization
 1. Enable international localization
-2. Set keycloak default theme or custom theme on account,login,email,admin forms
+2. Set keycloak default theme or custom theme on account,login,email,admin (mb optional) forms
 3. ...
 4. PROFIT! (don't know why for all)
 ## Enable HTTP instead of HTTPS
