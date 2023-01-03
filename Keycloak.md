@@ -6,6 +6,12 @@
 ## Kerberos Config
 1. [official docs](https://www.keycloak.org/docs/latest/server_admin/#_kerberos)
 2. [article](https://habr.com/ru/company/southbridge/blog/661209/)
-# Useful info
+# Configuration
+## Custom Theme
+## Localization
+1. Enable international localization
+2. Set keycloak default theme or custom theme on account,login,email,admin forms
+3. ...
+4. PROFIT! (don't know why for all)
 ## Enable HTTP instead of HTTPS
 `KC_HOSTNAME_STRICT_HTTPS=false` from [source](https://keycloak.discourse.group/t/kc-17-quarkus-how-to-disable-https-for-admin-endpoints/14249/5)
