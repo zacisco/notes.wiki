@@ -188,6 +188,13 @@ additional to
 ```
 spring.jpa.properties.hibernate.default_schema: other_services
 ```
+### [451 Unsupported Media Type] with multipart/form-data (FeignClient optional?)
+1. client send only `@RequestPart`
+2. server receive only `@RequestPart`
+then change on server `@RequestPart` to `@RequestParam`
+
+if on server used `@PathVariable` with `@RequestPart` - all will work as you expect
+
 ## Helpful info
 * [@ConfigurationProperties vs. @Value](https://docs.spring.io/spring-boot/docs/current/reference/html/features.html#features.external-config.typesafe-configuration-properties.vs-value-annotation)
 * [Валидация данных при помощи Bean Validation API](https://alexkosarev.name/2018/07/30/bean-validation-api/)
