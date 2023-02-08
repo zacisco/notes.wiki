@@ -68,7 +68,7 @@ certbot certonly -d app.example.com -d api.example.com
 certbot certonly --standalone -d _domain_
 
 # Update certificate with standalone webserver:
-certbot renew --standalone
+certbot renew
 ```
 ***
 # Troubleshooting
