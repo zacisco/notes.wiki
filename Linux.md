@@ -117,6 +117,16 @@ histdeln() {
   histdel $(( $n - $1 )) $(( $n - 1 ))
 }
 ```
+#### Clean history (w/o duplicates)
+##### Option 1:
+add in `.bashrc`
+```bash
+shopt -s histappend
+export HISTCONTROL=ignoreboth:erasedups
+export PROMPT_COMMAND="history -n; history -w; history -c; history -r"
+tac "$HISTFILE" | awk '!x[$0]++' > /tmp/tmpfile && tac /tmp/tmpfile > "$HISTFILE"
+rm /tmp/tmpfile
+```
 ***
 ## Troubleshooting
 1. [Переключение раскладки в TTY.](https://linuxoid85.github.io/LinuxSovet/stats/LFS/keyboard-lfs.html)
