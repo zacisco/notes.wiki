@@ -130,3 +130,17 @@ rm /tmp/tmpfile
 ***
 ## Troubleshooting
 1. [Переключение раскладки в TTY.](https://linuxoid85.github.io/LinuxSovet/stats/LFS/keyboard-lfs.html)
+***
+## SSH
+### Generating private auth key
+`ssh-keygen`
+
+params:
+```
+-m PEM - base64 encoding key (optional)
+-t _algo_ - rsa/dsa/ecdsa/ed25519
+-b _size_ - bits for priv key with algos: rsa/dsa/ecdsa
+-C _text_ - comment for key
+-f _path_ - path where save key with filename
+-N _passphrase_ - password for priv key (optional)
+```
