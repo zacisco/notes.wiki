@@ -174,6 +174,13 @@ XMLParser p = new XMLParser(worker);
 * [OAuth2](https://www.baeldung.com/spring-security-5-oauth2-login) (baeldung)
 * [Spring Boot Keycloak](https://www.baeldung.com/spring-boot-keycloak) (baeldung)
 
+### Security + Exceptions
+1. w/o Exception Handler (with ErrorController) > `response.sendError` in some filter/handler then you need implements `ErrorController` in @Advice handler
+2. with Exception Handler > `response.setStatus` and `HandlerExceptionResolver` with `resolveException(request, response, null, exception)`
+3. or send response as is through writer or stream
+
+[source](https://www.baeldung.com/spring-security-exceptionhandler)
+
 ## Spring Cloud
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
