@@ -185,6 +185,61 @@ XMLParser p = new XMLParser(worker);
 * [Spring Cloud API Gateway](https://sysout.ru/spring-cloud-api-gateway/)
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
 
+### Security + OAuth2 Client + OpenFeign
+* [Spring Cloud OpenFeign и авторизация](https://habr.com/en/post/717610/)
+* [Provide an OAuth2 Token to a Feign Client](https://www.baeldung.com/spring-cloud-feign-oauth-token) tutorial's src was very helpfully
+* [spring-security-openfeign source (custom)](https://github.com/loesak/spring-security-openfeign)
+* [Spring Cloud: Feign OAuth2 authentication](https://jmnarloch.wordpress.com/2015/10/14/spring-cloud-feign-oauth2-authentication/)
+* [Microservices with Spring Boot and Spring Cloud. From config server to OAuth2 server (without inMemory things) — Part 3](https://itnext.io/microservices-with-spring-boot-and-spring-cloud-441e3dabc67d)
+
+Very help:
+* source code
+   * `FeignAutoConfiguration` from `org.springframework.cloud.openfeign`
+   * `OAuth2AccessTokenInterceptor` from `org.springframework.cloud.openfeign.security`
+* docs
+   * [Actual spring-cloud-openfeign DOCS](https://docs.spring.io/spring-cloud-openfeign/docs/current/reference/html/)
+   * [OLD spring-cloud-openfeign DOCS](https://cloud.spring.io/spring-cloud-openfeign/reference/html/)
+
+<details>
+  <summary>Config for optional OAuth2 token header in some feign clients</summary>
+
+```JAVA
+import lombok.RequiredArgsConstructor;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnBean;
+import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
+import org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientProperties;
+import org.springframework.cloud.openfeign.security.OAuth2AccessTokenInterceptor;
+import org.springframework.context.annotation.Bean;
+import org.springframework.security.oauth2.client.AuthorizedClientServiceOAuth2AuthorizedClientManager;
+import org.springframework.security.oauth2.client.OAuth2AuthorizedClientManager;
+import org.springframework.security.oauth2.client.OAuth2AuthorizedClientService;
+import org.springframework.security.oauth2.client.registration.ClientRegistrationRepository;
+
+/**
+ *  Config for optional OAuth2 token header in some feign clients.<br/>
+ *  Get <b><u>first</u></b> registration from properties by default for configuration.
+ */
+@RequiredArgsConstructor
+public class OAuthFeignConfig {
+    private final OAuth2ClientProperties oAuth2ClientProperties;
+
+    @Bean
+    @ConditionalOnBean({OAuth2AuthorizedClientService.class, ClientRegistrationRepository.class})
+    @ConditionalOnMissingBean
+    public OAuth2AuthorizedClientManager feignOAuth2AuthorizedClientManager(ClientRegistrationRepository clientRegistrationRepository,
+            OAuth2AuthorizedClientService oAuth2AuthorizedClientService) {
+        return new AuthorizedClientServiceOAuth2AuthorizedClientManager(clientRegistrationRepository, oAuth2AuthorizedClientService);
+    }
+
+    @Bean
+    @ConditionalOnBean(OAuth2AuthorizedClientManager.class)
+    public OAuth2AccessTokenInterceptor defaultOAuth2AccessTokenInterceptor(OAuth2AuthorizedClientManager oAuth2AuthorizedClientManager) {
+        return new OAuth2AccessTokenInterceptor(oAuth2ClientProperties.getRegistration().keySet().iterator().next(), oAuth2AuthorizedClientManager);
+    }
+}
+```
+</details>
+
 ## Troubleshooting
 ### don't see tables in not default schema
 if you are using _@Query_ annotation in repository and using hikari, add
