@@ -78,6 +78,11 @@ execute and relogin: `sudo usermod -aG docker $USER`
    * [Свои контейнеры и сборка на DockerHub](https://www.youtube.com/watch?v=Lu1ziKbQYIQ)
    * [Docker compose - группы контейнеров](https://www.youtube.com/watch?v=4KbL5lbjK-M)
    * [Docker toolkit: ctop vs lazydocker](https://www.youtube.com/watch?v=KOXHoj4SYAk)
+### Dockerfile
+#### Exec form
+`CMD ["cmd", "param1", "param2"]` or `ENTRYPOINT ["cmd", "param1", "param2"]`
+#### Shell form
+`CMD cmd param1 param2` or `ENTRYPOINT cmd param1 param2` or `ENTRYPOINT exec cmd param1 param2`
 ## Kubernates
 * [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
 ***
