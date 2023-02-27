@@ -127,6 +127,15 @@ export PROMPT_COMMAND="history -n; history -w; history -c; history -r"
 tac "$HISTFILE" | awk '!x[$0]++' > /tmp/tmpfile && tac /tmp/tmpfile > "$HISTFILE"
 rm /tmp/tmpfile
 ```
+### SED (поиск и замена)
+Заменяем $TITLE на значение env переменной TITLE и $URL на значение URL с экранированием
+
+`sed -i 's@\$TITLE@'"$TITLE"'@' _file_` и `sed -i 's@\$URL@'"${URL//\//\/}"'@' _file_`
+
+или в одной команде
+```bash
+sed -i 's@\$TITLE@'"$TITLE"'@; s@\$URL@'"${URL//\//\/}"'@' _file_
+```
 ***
 ## Troubleshooting
 1. [Переключение раскладки в TTY.](https://linuxoid85.github.io/LinuxSovet/stats/LFS/keyboard-lfs.html)
