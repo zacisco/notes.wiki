@@ -186,6 +186,7 @@ XMLParser p = new XMLParser(worker);
 * [Spring Cloud Netflix Microservices](https://medium.com/@kirill.sereda/spring-cloud-netflix-microservices-start-project-%D1%81%D0%B5%D1%80%D0%B8%D1%8F-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9-%D1%87%D0%B0%D1%81%D1%82%D1%8C-1-7a892ad5f16)
 
 ### Security + OAuth2 Client + OpenFeign
+* [Spring Cloud OpenFeign и авторизация (OAuth2). Ещё проще](https://habr.com/en/post/719934/) ([моя](https://github.com/zacisco) статья)
 * [Spring Cloud OpenFeign и авторизация](https://habr.com/en/post/717610/)
 * [Provide an OAuth2 Token to a Feign Client](https://www.baeldung.com/spring-cloud-feign-oauth-token) tutorial's src was very helpfully
 * [spring-security-openfeign source (custom)](https://github.com/loesak/spring-security-openfeign)
