@@ -264,6 +264,37 @@ if on server used `@PathVariable` with `@RequestPart` - all will work as you exp
 * [Injecting HTTP Headers in Spring Rest Controller](https://justamonad.com/injecting-headers-in-spring-rest-controller-requestheader/)
 * [Spring @Transactional — ошибки, которые совершали все](https://habr.com/ru/company/otus/blog/574470/)
 ***
+# Certificates in JAVA
+## Way to add certificates
+* add without explicit indication of trust
+* add with explicit indication of trust
+### 1st way example
+```
+#It will check the chain and if it doesn't like it, java will throw an error
+keytool -import -alias CHOOSE-AN-ALIAS -file certificate.pem -keystore /path/to/your/truststore
+```
+### 2nd way example
+```
+#In the second case, you say to explicitly trust this certificate, even if there is something wrong with the chain
+keytool -trustcacerts -keystore /path/to/your/truststore -storepass changeit -importcert -alias <your_alias> -file <path_to_file>
+```
+<html>
+<body>
+<!--StartFragment-->
+
+OPERATING SYSTEM | DEFAULT TRUSTSTORE LOCATION
+-- | --
+General | $JAVA_HOME/lib/security/cacerts
+Linux (RHEL and related distros, including the OpenJDK docker image) | /etc/pki/java/cacerts †
+Linux (Ubuntu) | /etc/ssl/certs/java/cacerts ‡
+Mac (with JRE installed only) | $(/usr/libexec/java_home)/lib/security/cacerts
+Mac (with JDK installed) | $(/usr/libexec/java_home)/jre/lib/security/cacerts
+Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
+
+<!--EndFragment-->
+</body>
+</html>
+
 # Logging
 ## Loggers
 * logging (pure Java)
@@ -354,4 +385,10 @@ logging.level:
 * [Ultimate Guide for Reading Files in Java (Benchmarks)](https://funnelgarden.com/java_read_file/)
 * Java Files Tutorial
   * [How to Read Files Easily and Fast [Part 1]](https://www.happycoders.eu/java/how-to-read-files-easily-and-fast/)
-  * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)
+  * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)OPERATING SYSTEM	DEFAULT TRUSTSTORE LOCATION
+General	$JAVA_HOME/lib/security/cacerts
+Linux (RHEL and related distros, including the [OpenJDK docker image](https://hub.docker.com/_/openjdk))	/etc/pki/java/cacerts †
+Linux (Ubuntu)	/etc/ssl/certs/java/cacerts ‡
+Mac (with JRE installed only)	$(/usr/libexec/java_home)/lib/security/cacerts
+Mac (with JDK installed)	$(/usr/libexec/java_home)/jre/lib/security/cacerts
+Windows	C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
