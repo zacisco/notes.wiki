@@ -271,13 +271,16 @@ if on server used `@PathVariable` with `@RequestPart` - all will work as you exp
 ### 1st way example
 ```
 #It will check the chain and if it doesn't like it, java will throw an error
+
 keytool -import -alias CHOOSE-AN-ALIAS -file certificate.pem -keystore /path/to/your/truststore
 ```
 ### 2nd way example
 ```
 #In the second case, you say to explicitly trust this certificate, even if there is something wrong with the chain
+
 keytool -trustcacerts -keystore /path/to/your/truststore -storepass changeit -importcert -alias <your_alias> -file <path_to_file>
 ```
+## Where’s the Java truststore?
 <html>
 <body>
 <!--StartFragment-->
@@ -294,6 +297,31 @@ Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
 <!--EndFragment-->
 </body>
 </html>
+† On RHEL, update your truststore using the update-ca-trust command.
+
+‡ On Ubuntu, update your truststore [using the update-ca-certificates command](https://ubuntu.com/server/docs/security-trust-store).
+
+## How to grab all certificates from site
+
+### From terminal
+```
+REMOTE_HOST=untrusted-root.badssl.com
+
+echo | openssl s_client -showcerts -partial_chain \
+    -servername ${REMOTE_HOST} -connect ${REMOTE_HOST}:443 \
+    | awk '/BEGIN/,/END/{ if(/BEGIN/){a++}; out="cert"a".pem"; print >out}'
+```
+
+### If you want use it from script
+```
+REMOTE_HOST=$1
+
+echo \
+    | openssl s_client -showcerts -partial_chain \
+    -servername ${REMOTE_HOST} -connect ${REMOTE_HOST}:443 \
+    | awk '/BEGIN/,/END/{ if(/BEGIN/){a++}; out="'"${remote_host}"'"a".pem"; print >out}'
+```
+
 
 # Logging
 ## Loggers
