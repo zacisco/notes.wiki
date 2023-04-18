@@ -321,7 +321,9 @@ echo \
     -servername ${REMOTE_HOST} -connect ${REMOTE_HOST}:443 \
     | awk '/BEGIN/,/END/{ if(/BEGIN/){a++}; out="'"${remote_host}"'"a".pem"; print >out}'
 ```
-
+# JMIX
+## Links:
+[Samples](https://github.com/jmix-framework/jmix-samples)
 
 # Logging
 ## Loggers
