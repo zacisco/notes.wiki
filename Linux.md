@@ -128,6 +128,7 @@ tac "$HISTFILE" | awk '!x[$0]++' > /tmp/tmpfile && tac /tmp/tmpfile > "$HISTFILE
 rm /tmp/tmpfile
 ```
 ### SED (поиск и замена)
+#### Замены с ENV
 Заменяем $TITLE на значение env переменной TITLE и $URL на значение URL с экранированием
 
 `sed -i 's@\$TITLE@'"$TITLE"'@' _file_` и `sed -i 's@\$URL@'"${URL//\//\/}"'@' _file_`
@@ -136,6 +137,13 @@ rm /tmp/tmpfile
 ```bash
 sed -i 's@\$TITLE@'"$TITLE"'@; s@\$URL@'"${URL//\//\/}"'@' _file_
 ```
+#### Замены в файлах с тегами
+##### one line file
+`sed -i -e 's/<TAG>.*<\/TAG>//g' FILE`
+##### multiline
+`sed -i '/<TAG>/,/<\/TAG>/d' FILE` - delete with TAGs
+
+`sed -i '/<TAG>/,/<\/TAG>/{//!d}' FILE` - delete without TAGs
 ***
 ## Troubleshooting
 1. [Переключение раскладки в TTY.](https://linuxoid85.github.io/LinuxSovet/stats/LFS/keyboard-lfs.html)
