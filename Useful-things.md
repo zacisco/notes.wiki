@@ -127,3 +127,10 @@ enable `chrome://flags/#enable-webrtc-pipewire-capturer` flag in features
 ***
 #### Run .desktop app with root prompt
 use `Exec=pkexec app_name`
+# Other
+Generate RSA for Java app
+```
+openssl genrsa -out app.priv 4096
+openssl rsa -in app.priv -pubout -outform PEM -out app.pub
+openssl pkcs8 -topk8 -inform PEM -in app.priv -out app.priv -nocrypt
+```
