@@ -333,6 +333,19 @@ echo \
 * SLF4J (simple logging facade for java)
 
 ![<img src="https://user-images.githubusercontent.com/2534400/208764178-421678ee-0ab0-46fa-b7dd-5f50b3e4e5c9.png" width="500px">](https://user-images.githubusercontent.com/2534400/208764178-421678ee-0ab0-46fa-b7dd-5f50b3e4e5c9.png)
+### With libs:
+* SLF4J → Logback
+* SLF4J → slf4j-log4j12 → Log4j
+* SLF4J → log4j-slf4j-impl → Log4j 2
+* SLF4J → slf4j-jdk14 → JUL
+* SLF4J → slf4j-jcl → JCL
+* JCL → JUL
+* JCL → Log4j
+* log4j2-api → log4j2-cor
+* log4j2-api → log4j-to-slf4j → SLF4J
+
+![<img src="https://github.com/zacisco/notes/assets/2534400/2d201fd8-1ecc-470b-9e3c-b16daa13de33.png" width="500px">](https://github.com/zacisco/notes/assets/2534400/2d201fd8-1ecc-470b-9e3c-b16daa13de33.png)
+
 ## Levels
 ![<img src="https://user-images.githubusercontent.com/2534400/208762216-826d41d4-a96d-488f-a15d-2e175a9082a9.png" width="500px">](https://user-images.githubusercontent.com/2534400/208762216-826d41d4-a96d-488f-a15d-2e175a9082a9.png)
 * ALL – The ALL has the lowest possible rank and is intended to turn on all logging. => All logging.
