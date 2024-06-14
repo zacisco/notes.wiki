@@ -9,6 +9,6 @@ Welcome to the notes wiki!
 5. [Many Text Tools](https://jsonformatter.org/)
 6. [JSONPATH](https://jsonpath.com/) Tool
 7. [YAML <-> PROP converter](https://www.toyaml.com/index.html)
-8. [PlantUML](https://www.plantuml.com) & [PlantText UML](https://www.planttext.com/)
+8. [Mermaid Live Editor](https://mermaid.live/edit) & [PlantUML](https://www.plantuml.com) & [PlantText UML](https://www.planttext.com/)
 9. [Mermaid Text UML](https://mermaid-js.github.io/mermaid/#/)
 10. [Useful copy text to VDS without copy/paste](https://pypi.org/project/keyboard/)
