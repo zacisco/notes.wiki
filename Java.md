@@ -264,23 +264,30 @@ if on server used `@PathVariable` with `@RequestPart` - all will work as you exp
 * [Injecting HTTP Headers in Spring Rest Controller](https://justamonad.com/injecting-headers-in-spring-rest-controller-requestheader/)
 * [Spring @Transactional — ошибки, которые совершали все](https://habr.com/ru/company/otus/blog/574470/)
 ***
-# Certificates in JAVA
-## Way to add certificates
+# Certificates
+Утилита для проверки сертификата - keytool. 
+
+Обратите внимание что openssl может показывать поле street, вместо STREET.
+Также openssl "переворачивает" поля сертификата, отображая их в зеркальном порядке.
+При проверке штатными средствами Windows также могут быть недостатки: поле ST=Moscow отображается как S=Moscow.
+Выполните проверку своего DN сертификата несколькими инструментами, кафка требует полного соответствия полей, их порядка и регистра всех букв
+## Certificates in JAVA
+### Way to add certificates
 * add without explicit indication of trust
 * add with explicit indication of trust
-### 1st way example
+#### 1st way example
 ```
 #It will check the chain and if it doesn't like it, java will throw an error
 
 keytool -import -alias CHOOSE-AN-ALIAS -file certificate.pem -keystore /path/to/your/truststore
 ```
-### 2nd way example
+#### 2nd way example
 ```
 #In the second case, you say to explicitly trust this certificate, even if there is something wrong with the chain
 
 keytool -trustcacerts -keystore /path/to/your/truststore -storepass changeit -importcert -alias <your_alias> -file <path_to_file>
 ```
-## Where’s the Java truststore?
+### Where’s the Java truststore?
 <html>
 <body>
 <!--StartFragment-->
@@ -301,9 +308,9 @@ Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
 
 ‡ On Ubuntu, update your truststore [using the update-ca-certificates command](https://ubuntu.com/server/docs/security-trust-store).
 
-## How to grab all certificates from site
+### How to grab all certificates from site
 
-### From terminal
+#### From terminal
 ```
 REMOTE_HOST=untrusted-root.badssl.com
 
@@ -312,7 +319,7 @@ echo | openssl s_client -showcerts -partial_chain \
     | awk '/BEGIN/,/END/{ if(/BEGIN/){a++}; out="cert"a".pem"; print >out}'
 ```
 
-### If you want use it from script
+#### If you want use it from script
 ```
 REMOTE_HOST=$1
 
