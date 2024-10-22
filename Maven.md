@@ -2,7 +2,6 @@
 
 *This list originated from a wiki page from Codehaus (http://docs.codehaus.org/display/MAVENUSER/MavenPropertiesGuide) which unfortunately has been gone with the shutdown of Codehaus*
 
-
 Note: In Maven 3.0, all pom.* properties are deprecated. Use project.* instead!
 
 ## Built-in properties
@@ -79,4 +78,5 @@ To access the parent version: `${parent.version}.`
 The pattern `${someX.someY.someZ}` can simply sometimes mean getSomeX().getSomeY().getSomeZ(). Thus, properties such as ${project.build.directory} is translated to getProject().getBuild().getDirectory().
 
 ## Further information
-http://maven.apache.org/components/ref/3-LATEST/maven-model-builder/
+https://maven.apache.org/components/ref/3-LATEST/maven-model-builder/
+https://books.sonatype.com/mvnref-book/reference/resource-filtering-sect-properties.html
