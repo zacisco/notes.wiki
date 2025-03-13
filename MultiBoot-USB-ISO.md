@@ -1,4 +1,4 @@
-# grub4dos
+# [grub4dos](https://github.com/chenall/grub4dos)
 ## Установка Grub4dos на USB
 Форматируем диск на 2 раздела (1й - fat32, 2й - ntfs)  
 fat32 - однозначно для возможности uefi загрузки  
@@ -49,8 +49,8 @@ rem mkisofs.exe -help
 @pause
 ```
 </details>
-
 Дальше через UltraISO правим/добавляем файлы
+
 ---
 во всех случаях кладём в корень файлы: menu.lst и grldr  
 в случае USB с 2мя разделами - в корень раздела fat32  
