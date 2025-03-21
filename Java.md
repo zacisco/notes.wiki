@@ -288,22 +288,15 @@ keytool -import -alias CHOOSE-AN-ALIAS -file certificate.pem -keystore /path/to/
 keytool -trustcacerts -keystore /path/to/your/truststore -storepass changeit -importcert -alias <your_alias> -file <path_to_file>
 ```
 ### Where’s the Java truststore?
-<html>
-<body>
-<!--StartFragment-->
+| OPERATING SYSTEM | DEFAULT TRUSTSTORE LOCATION |
+| ----- | ----- |
+| General | $JAVA_HOME/lib/security/cacerts |
+| Linux (RHEL and related distros, including the [OpenJDK docker image](https://hub.docker.com/_/openjdk)) | /etc/pki/java/cacerts † |
+| Linux (Ubuntu) | /etc/ssl/certs/java/cacerts ‡ |
+| Mac (with JRE installed only) | $(/usr/libexec/java_home)/lib/security/cacerts |
+| Mac (with JDK installed) | $(/usr/libexec/java_home)/jre/lib/security/cacerts |
+| Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts |
 
-OPERATING SYSTEM | DEFAULT TRUSTSTORE LOCATION
--- | --
-General | $JAVA_HOME/lib/security/cacerts
-Linux (RHEL and related distros, including the OpenJDK docker image) | /etc/pki/java/cacerts †
-Linux (Ubuntu) | /etc/ssl/certs/java/cacerts ‡
-Mac (with JRE installed only) | $(/usr/libexec/java_home)/lib/security/cacerts
-Mac (with JDK installed) | $(/usr/libexec/java_home)/jre/lib/security/cacerts
-Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
-
-<!--EndFragment-->
-</body>
-</html>
 † On RHEL, update your truststore using the update-ca-trust command.
 
 ‡ On Ubuntu, update your truststore [using the update-ca-certificates command](https://ubuntu.com/server/docs/security-trust-store).
@@ -437,12 +430,3 @@ logging.level:
   * [How to Read Files Easily and Fast [Part 1]](https://www.happycoders.eu/java/how-to-read-files-easily-and-fast/)
   * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)
 * [Full Stack "course"](https://dan-it.gitlab.io/fs-book/)
-
-| OPERATING SYSTEM | DEFAULT TRUSTSTORE LOCATION |
-| ----- | ----- |
-| General | $JAVA_HOME/lib/security/cacerts |
-| Linux (RHEL and related distros, including the [OpenJDK docker image](https://hub.docker.com/_/openjdk)) | /etc/pki/java/cacerts † |
-| Linux (Ubuntu) | /etc/ssl/certs/java/cacerts ‡ |
-| Mac (with JRE installed only) | $(/usr/libexec/java_home)/lib/security/cacerts |
-| Mac (with JDK installed) | $(/usr/libexec/java_home)/jre/lib/security/cacerts |
-| Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts |
