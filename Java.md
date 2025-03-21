@@ -435,10 +435,14 @@ logging.level:
 * [Ultimate Guide for Reading Files in Java (Benchmarks)](https://funnelgarden.com/java_read_file/)
 * Java Files Tutorial
   * [How to Read Files Easily and Fast [Part 1]](https://www.happycoders.eu/java/how-to-read-files-easily-and-fast/)
-  * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)OPERATING SYSTEM	DEFAULT TRUSTSTORE LOCATION
-General	$JAVA_HOME/lib/security/cacerts
-Linux (RHEL and related distros, including the [OpenJDK docker image](https://hub.docker.com/_/openjdk))	/etc/pki/java/cacerts †
-Linux (Ubuntu)	/etc/ssl/certs/java/cacerts ‡
-Mac (with JRE installed only)	$(/usr/libexec/java_home)/lib/security/cacerts
-Mac (with JDK installed)	$(/usr/libexec/java_home)/jre/lib/security/cacerts
-Windows	C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts
+  * [How to Write Files Quickly and Easily [Part 2]](https://www.happycoders.eu/java/how-to-write-files-quickly-and-easily/)
+* [Full Stack "course"](https://dan-it.gitlab.io/fs-book/)
+
+| OPERATING SYSTEM | DEFAULT TRUSTSTORE LOCATION |
+| ----- | ----- |
+| General | $JAVA_HOME/lib/security/cacerts |
+| Linux (RHEL and related distros, including the [OpenJDK docker image](https://hub.docker.com/_/openjdk)) | /etc/pki/java/cacerts † |
+| Linux (Ubuntu) | /etc/ssl/certs/java/cacerts ‡ |
+| Mac (with JRE installed only) | $(/usr/libexec/java_home)/lib/security/cacerts |
+| Mac (with JDK installed) | $(/usr/libexec/java_home)/jre/lib/security/cacerts |
+| Windows | C:\Program Files (x86)\Java\jre<version>\lib\security\cacerts |
