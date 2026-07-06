@@ -8,7 +8,7 @@
 # Self-hosted solutions
 [3X-UI](https://github.com/MHSanaei/3x-ui) - Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https://github.com/xtls/xray-core) protos)
 
-[olcRTC](https://github.com/openlibrecommunity/olcrtc) - for using whitelist webRTC services as proxy
+[olcRTC](https://github.com/openlibrecommunity/olcrtc) - for using webRTC services as proxy, if service in whitelist you can bypass whitelist
 
 
 # Protocols
