@@ -40,3 +40,8 @@ A new proxy protocol that does not make TLS-handshakes. Simply sending encrypted
 # Clients
 ## [olcBox](https://github.com/alananisimov/olcbox) 
 Multiplatform client for olcRTC
+## Sing-Box Clients
+1. [NekoBox](https://github.com/MatsuriDayo/NekoBoxForAndroid) - Very customizable (config and rules) android client for XRay-Core protos and more.
+2. [NekoBox by Starifly](https://4pda.to/forum/index.php?showtopic=1115791) - fork NekoBox + additional functions
+3. [NekoBox+](https://4pda.to/forum/index.php?showtopic=1121122) - fork <u>NekoBox by Starifly</u> with more funcs and patches
+4. [Throne](https://github.com/throneproj/Throne) - fork [NekoRay for PC](https://github.com/Matsuridayo/nekoray)
