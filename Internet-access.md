@@ -30,4 +30,5 @@ that proto using [Chromium](https://github.com/chromium/chromium) transport as p
 A new proxy protocol that does not make TLS-handshakes. Simply sending encrypted traffic without TLS can allow DPI to detect the protocol, as happened with ShadowSocks. Now undetected
 
 # Clients
-[olcBox](https://github.com/alananisimov/olcbox) - client for olcRTC
+## [olcBox](https://github.com/alananisimov/olcbox) 
+Multiplatform client for olcRTC
