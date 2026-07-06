@@ -13,15 +13,21 @@
 
 # Protocols
 
-OpenVPN, Wireguard, ShadowSocks, IKEv2 - detected protocols, bad for bypasses
+## Old & detected protocols
+do not use this for bypasses
+OpenVPN, Wireguard, ShadowSocks, IKEv2
 
-VLess - A small, time-independent [Xray-Core](https://github.com/xtls/xray-core) protocol that can be assembled and configured like a Lego set from transport and security protocols. Reality security good for active probing protection, XHTTP transport good for making fake http traffic
+## VLess 
+A small, time-independent [Xray-Core](https://github.com/xtls/xray-core) protocol that can be assembled and configured like a Lego set from transport and security protocols. Reality security good for active probing protection, XHTTP transport good for making fake http traffic
 
-Hysteria2 - [Xray-Core](https://github.com/xtls/xray-core) UDP-based protocol, faster than vless, especially in noisy networks, also has active probing protection, but UDP traffic is suspect for DPI
+## Hysteria2 
+[Xray-Core](https://github.com/xtls/xray-core) UDP-based protocol, faster than vless, especially in noisy networks, also has active probing protection, but UDP traffic is suspect for DPI
 
-[NaïveProxy](https://github.com/klzgrad/naiveproxy) - use [Chromium](https://github.com/chromium/chromium) transport as proxy, You don't disguise yourself, you become Chromium traffic.
+## [NaïveProxy](https://github.com/klzgrad/naiveproxy) 
+that proto using [Chromium](https://github.com/chromium/chromium) transport as proxy, You don't disguise yourself, you become Chromium traffic.
 
-[Mieru](https://github.com/enfein/mieru) - A new proxy protocol that does not make TLS-handshakes. Simply sending encrypted traffic without TLS can allow DPI to detect the protocol, as happened with ShadowSocks.
+## [Mieru](https://github.com/enfein/mieru) 
+A new proxy protocol that does not make TLS-handshakes. Simply sending encrypted traffic without TLS can allow DPI to detect the protocol, as happened with ShadowSocks. Now undetected
 
 # Clients
 [olcBox](https://github.com/alananisimov/olcbox) - client for olcRTC
