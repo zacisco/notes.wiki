@@ -53,7 +53,7 @@ Multiplatform client for olcRTC
 4. [Throne](https://github.com/throneproj/Throne) - fork [NekoRay for PC](https://github.com/Matsuridayo/nekoray)
 
 
-# Bypass Tricks
+# Other Bypass Tricks
 
 ## Cascade servers
 It helps when there are strict restrictions on connecting to foreign servers—such as paid international traffic or speed throttling. Since such restrictions rarely apply to hosting providers, you can set up a cascaded server configuration: your traffic first goes to a server in your own country (ideally in the same city), then to the foreign server, and only then exits to the international network.
