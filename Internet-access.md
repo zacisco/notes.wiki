@@ -15,7 +15,9 @@
 
 OpenVPN, Wireguard, ShadowSocks, IKEv2 - detected protocols, bad for bypasses
 
-VLess - A small, time-independent protocol that can be assembled and configured like a Lego set from transport and security protocols.
+VLess - A small, time-independent [Xray-Core](https://github.com/xtls/xray-core) protocol that can be assembled and configured like a Lego set from transport and security protocols. Reality security good for active probing protection, XHTTP transport good for making fake http traffic
+
+Hysteria2 - [Xray-Core](https://github.com/xtls/xray-core) UDP-based protocol, faster than vless, especially in noisy networks, also has active probing protection, but UDP traffic is suspect for DPI
 
 [NaïveProxy](https://github.com/klzgrad/naiveproxy) - use [Chromium](https://github.com/chromium/chromium) transport as proxy, You don't disguise yourself, you become Chromium traffic.
 
