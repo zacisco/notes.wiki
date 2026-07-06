@@ -1,9 +1,15 @@
 # No server DPI Bypassing
-[Zapret](https://github.com/bol-van/zapret) - DPI bypass, can bypass proto blocks, can't bypass per ip blocks
+## [Zapret](https://github.com/bol-van/zapret) 
+DPI bypass for PC, can bypass proto blocks, can't bypass per ip blocks
 
-[Zapret2](https://github.com/bol-van/zapret2) - Updated Zapret version
+## [Zapret2](https://github.com/bol-van/zapret2) 
+Updated Zapret version
 
-[Zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) - Public configuration of Zapret
+## [Zapret-discord-youtube](https://github.com/Flowseal/zapret-discord-youtube) 
+Public configuration of Zapret
+
+## [ByeByeDPI](https://github.com/romanvht/ByeByeDPI)
+No root DPI bypassing for Android, works in a way similar to a Zapret
 
 # Self-hosted solutions
 [3X-UI](https://github.com/MHSanaei/3x-ui) - Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https://github.com/xtls/xray-core) protos)
