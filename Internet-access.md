@@ -1,4 +1,4 @@
-# No server DPI Bypassing
+# Serverless DPI Bypassing
 ## [Zapret](https://github.com/bol-van/zapret) 
 DPI bypass for PC, can bypass proto blocks, can't bypass per ip blocks
 
@@ -16,7 +16,7 @@ No root DPI bypassing for Android, works in a way similar to a Zapret
 Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https://github.com/xtls/xray-core) protocols)
 
 ## [olcRTC](https://github.com/openlibrecommunity/olcrtc) 
-for using webRTC services as proxy, if service in whitelist you can bypass whitelist
+for using webRTC services for videocalls as proxy, if service in whitelist you can bypass whitelist, work now, but webRTC services may trying to ban this abuses, theoretically DPI can't detect this now because voice traffic doesn't have any patterns. In addition, this service ensures high traffic speeds for high-quality video and audio. This method is possibly one of the fastest when whitelists are enabled.
 
 
 # Protocols
@@ -51,3 +51,12 @@ Multiplatform client for olcRTC
 2. [NekoBox by Starifly](https://4pda.to/forum/index.php?showtopic=1115791) - fork NekoBox + additional functions
 3. [NekoBox+](https://4pda.to/forum/index.php?showtopic=1121122) - fork <u>NekoBox by Starifly</u> with more funcs and patches
 4. [Throne](https://github.com/throneproj/Throne) - fork [NekoRay for PC](https://github.com/Matsuridayo/nekoray)
+
+
+# Bypass Tricks
+
+## Cascade servers
+It helps when there are strict restrictions on connecting to foreign servers—such as paid international traffic or speed throttling. Since such restrictions rarely apply to hosting providers, you can set up a cascaded server configuration: your traffic first goes to a server in your own country (ideally in the same city), then to the foreign server, and only then exits to the international network.
+
+## CDN/DDoS protection hidding
+This allows you to hide your server's IP address from DPI, which offers significant advantages: on paper, the connection to your server appears to originate from a major, popular CDN network, providing an extra layer of masking. Essentially, it functions as a cascaded proxy where the first link in the chain is the entire CDN network rather than your server. If the CDN service is whitelisted, your server is effectively whitelisted too; while this method may incur additional costs, it is extremely fast.
