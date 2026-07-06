@@ -13,7 +13,7 @@ No root DPI bypassing for Android, works in a way similar to a Zapret
 
 # Solutions for self-hosting
 ## [3X-UI](https://github.com/MHSanaei/3x-ui) 
-Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https://github.com/xtls/xray-core) protos)
+Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https://github.com/xtls/xray-core) protocols)
 
 ## [olcRTC](https://github.com/openlibrecommunity/olcrtc) 
 for using webRTC services as proxy, if service in whitelist you can bypass whitelist
@@ -36,6 +36,12 @@ that proto using [Chromium](https://github.com/chromium/chromium) transport as p
 
 ## [Mieru](https://github.com/enfein/mieru) 
 A new proxy protocol that does not make TLS-handshakes. Simply sending encrypted traffic without TLS can allow DPI to detect the protocol, as happened with ShadowSocks. Now undetected
+
+## [DNSTT](https://github.com/1andrevich/dnstt)
+Using DNS requests as VPN, slow, but work on very strict whitelists, it can be DPIed by spam of BASE64 subdomains requests, work now
+
+## [PingTunnel](https://github.com/esrrhs/pingtunnel)
+Using ICMP requests as VPN, slow, but work if standart internet protos are shutdowned, slow and can be DPIed by anomaly count of large pings, work now
 
 # Clients
 ## [olcBox](https://github.com/alananisimov/olcbox) 
