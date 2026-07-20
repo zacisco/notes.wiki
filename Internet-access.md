@@ -18,6 +18,9 @@ Panel for Xray protocols(VLess, Hysteria2, Wireguard and other [Xray-Core](https
 ## [olcRTC](https://github.com/openlibrecommunity/olcrtc) 
 for using webRTC services for videocalls as proxy, if service in whitelist you can bypass whitelist, work now, but webRTC services may trying to ban this abuses, theoretically DPI can't detect this now because voice traffic doesn't have any patterns. In addition, this service ensures high traffic speeds for high-quality video and audio. This method is possibly one of the fastest when whitelists are enabled.
 
+## [S-UI](https://github.com/alireza0/s-ui)
+panel for sing-box protocols(NaiveProxy, ShadowTLS and other sing-box protocols)
+
 
 # Protocols
 
