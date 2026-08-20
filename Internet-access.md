@@ -55,6 +55,12 @@ Multiplatform client for olcRTC
 3. [NekoBox+](https://4pda.to/forum/index.php?showtopic=1121122) - fork <u>NekoBox by Starifly</u> with more funcs and patches
 4. [Throne](https://github.com/throneproj/Throne) - fork [NekoRay for PC](https://github.com/Matsuridayo/nekoray)
 
+# Geo IP/Site actual databases
+1. [SagerNet](https://github.com/SagerNet/sing-geosite)
+2. [Soffchen](https://github.com/soffchen/sing-geoip)
+3. [Loyalsoldier](https://github.com/Loyalsoldier/v2ray-rules-dat)
+4. [runetfreedom](https://github.com/runetfreedom/russia-v2ray-rules-dat) - with ru ip/domain black lists
+5. [MetaCubeX](https://github.com/MetaCubeX/meta-rules-dat)
 
 # Other Bypass Tricks
 
