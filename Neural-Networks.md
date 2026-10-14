@@ -1,6 +1,18 @@
+# Servers
+## SGLang
+[Home](https://sglang.io/) / [Repo](https://github.com/sgl-project/sglang)
+## vLLM
+[Home](https://vllm.ai/) / [Repo](https://github.com/vllm-project/vllm)
+## Ollama
+[Home](https://ollama.com/) / [Repo](https://github.com/ollama/ollama)
+## llama.cpp
+[Home](https://llama.app/) / [Repo](https://github.com/ggml-org/llama.cpp)
+## LMStudio
+[Home](https://lmstudio.ai/) / [Repo](https://github.com/lmstudio-ai)
+
 # Harenesses
 ## OpenCode
-[Home Page](https://opencode.ai) / [Repo](https://github.com/anomalyco/opencode)
+[Home](https://opencode.ai) / [Repo](https://github.com/anomalyco/opencode)
 ## Pi.dev
 [Home](https://pi.dev/) / [Repo](https://github.com/earendil-works/pi/tree/main/packages/coding-agent)
 ## Cline
