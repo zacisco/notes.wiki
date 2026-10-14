@@ -15,8 +15,13 @@
 [Home](https://opencode.ai) / [Repo](https://github.com/anomalyco/opencode)
 ## Pi.dev
 [Home](https://pi.dev/) / [Repo](https://github.com/earendil-works/pi/tree/main/packages/coding-agent)
+## OpenClaw
+[Home](https://openclaw.ai/) / [Repo](https://github.com/openclaw/openclaw)
+## Cherry Studio
+[Home](https://cherryai.com/) / [Repo](https://github.com/CherryHQ/cherry-studio)
 ## Cline
 [Home](https://cline.bot/) / [Repo](https://github.com/cline/cline)
+
 # MCP
 ## lean-ctx
 [Home](https://leanctx.com/) / [Repo](https://github.com/yvgude/lean-ctx)
